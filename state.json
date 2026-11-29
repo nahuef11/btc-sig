@@ -614,7 +614,8 @@
    "ts": "2026-11-22T13:57:07+00:00",
    "price": 60734.2,
    "score": -13,
-   "action": "ESPERAR"
+   "action": "ESPERAR",
+   "ret": -0.0186
   },
   {
    "ts": "2026-11-22T14:50:07+00:00",
@@ -1431,6 +1432,12 @@
    "price": 58879.2,
    "score": -25,
    "action": "ESPERAR"
+  },
+  {
+   "ts": "2026-11-29T14:05:10+00:00",
+   "price": 59606.6,
+   "score": -20,
+   "action": "ESPERAR"
   }
  ],
  "weights": {
@@ -1442,10 +1449,6 @@
   "news": 0.119
  },
  "oi": [
-  [
-   "2026-11-26T16:04:03+00:00",
-   3195159.320000013
-  ],
   [
    "2026-11-26T17:10:48+00:00",
    3207048.1500000115
@@ -1681,6 +1684,10 @@
   [
    "2026-11-29T12:58:16+00:00",
    3323585.180000015
+  ],
+  [
+   "2026-11-29T14:05:10+00:00",
+   3257124.8200000133
   ]
  ],
  "learn": {
@@ -1824,14 +1831,14 @@
    "a": "ESPERAR",
    "b": "bajista leve",
    "m24": "se mantiene lateral",
-   "m7": "cae con fuerza",
+   "m7": "baja",
    "z": "soporte",
    "e": false,
    "f": "miedo extremo",
    "n": "negativas",
    "g": ""
   },
-  "text": "BTC se mantiene lateral en 24 h y cae con fuerza 3,6 % en la semana. Cotiza por debajo de su media de corto plazo, cerca del soporte 58.890. Las se\u00f1ales se inclinan a la baja sin llegar a dar venta. Novedad: el precio ahora se mantiene lateral en 24 h; el precio lleg\u00f3 cerca del soporte."
+  "text": "BTC se mantiene lateral en 24 h y baja 2,6 % en la semana. Cotiza por debajo de su media de corto plazo, cerca del soporte 58.890. Las se\u00f1ales se inclinan a la baja sin llegar a dar venta."
  },
  "paper": {
   "open": null,
@@ -1878,10 +1885,10 @@
    [
     "2026-11-29",
     10000.0,
-    9585.87
+    9702.98
    ]
   ],
-  "eur": 53897.4,
+  "eur": 54555.9,
   "last_sum": "2026-11-28"
  }
 }
