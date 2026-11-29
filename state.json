@@ -572,13 +572,15 @@
    "ts": "2026-11-22T08:16:47+00:00",
    "price": 59183.1,
    "score": -8,
-   "action": "ESPERAR"
+   "action": "ESPERAR",
+   "ret": -0.008
   },
   {
    "ts": "2026-11-22T08:33:42+00:00",
    "price": 59759.4,
    "score": -9,
-   "action": "ESPERAR"
+   "action": "ESPERAR",
+   "ret": -0.0175
   },
   {
    "ts": "2026-11-22T09:48:28+00:00",
@@ -1395,6 +1397,12 @@
    "price": 59421.2,
    "score": -18,
    "action": "ESPERAR"
+  },
+  {
+   "ts": "2026-11-29T08:52:00+00:00",
+   "price": 58712.2,
+   "score": -25,
+   "action": "ESPERAR"
   }
  ],
  "weights": {
@@ -1406,10 +1414,6 @@
   "news": 0.116
  },
  "oi": [
-  [
-   "2026-11-26T09:04:18+00:00",
-   3157887.2000000114
-  ],
   [
    "2026-11-26T10:13:45+00:00",
    3165868.550000011
@@ -1645,6 +1649,10 @@
   [
    "2026-11-29T07:09:43+00:00",
    3301459.5100000156
+  ],
+  [
+   "2026-11-29T08:52:00+00:00",
+   3275134.3400000148
   ]
  ],
  "learn": {
@@ -1788,22 +1796,17 @@
    "a": "ESPERAR",
    "b": "bajista leve",
    "m24": "se mantiene lateral",
-   "m7": "baja",
+   "m7": "cae con fuerza",
    "z": "soporte",
    "e": false,
    "f": "miedo extremo",
    "n": "negativas",
    "g": ""
   },
-  "text": "BTC se mantiene lateral en 24 h y baja 3,0 % en la semana. Cotiza por debajo de su media de corto plazo, cerca del soporte 58.890. Las se\u00f1ales se inclinan a la baja sin llegar a dar venta. Novedad: el precio ahora se mantiene lateral en 24 h."
+  "text": "BTC se mantiene lateral en 24 h y cae con fuerza 4,0 % en la semana. Cotiza por debajo de su media de corto plazo, cerca del soporte 58.650. Las se\u00f1ales se inclinan a la baja sin llegar a dar venta."
  },
  "paper": {
-  "open": {
-   "t": 1795723491,
-   "entry": 60646.5,
-   "stop": 62247.11059034639,
-   "tp": 58512.35254620481
-  },
+  "open": null,
   "done": [
    {
     "t0": 1795579368,
@@ -1812,6 +1815,14 @@
     "exit": 61005,
     "why": "stop",
     "pnl": -3.22
+   },
+   {
+    "t0": 1795723491,
+    "t1": 1795939200,
+    "entry": 60646,
+    "exit": 58512,
+    "why": "objetivo",
+    "pnl": 3.32
    }
   ]
  },
@@ -1839,10 +1850,10 @@
    [
     "2026-11-29",
     10000.0,
-    9671.82
+    9555.72
    ]
   ],
-  "eur": 54380.7,
+  "eur": 53727.9,
   "last_sum": "2026-11-28"
  }
 }
