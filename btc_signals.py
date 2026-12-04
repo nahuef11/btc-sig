@@ -106,6 +106,13 @@ TOPICS = {"ETF": ("etf",), "Regulación": ("sec ", "regulat", "ban ", "lawsuit",
           "Seguridad": ("hack", "exploit", "stolen", "breach"), "Mercado": ("price", "rally", "crash", "liquidat", "whale", "precio"),
           "Adopción": ("adopt", "treasury", "reserve", "bank", "institution")}
 HIGH = ("hack", "exploit", "sec ", "etf", "ban ", "fed ", "fomc", "lawsuit", "liquidat", "crash", "reserve")
+POS += ("sube", "rebota", "récord", "máximos", "recupera", "dispara", "alza")
+NEG += ("cae ", "caída", "desplom", "se hunde", "hunde", "pánico", "liquidaciones", "venta masiva", "quantum", "cuántic", "mínimo")
+STRONG_NEG += ("quantum", "cuántic", "desplom", "se hunde", "pánico", "venta masiva")
+HIGH += ("quantum", "cuántic", "post-cuánt", "postcuánt", "desplom", "se hunde")
+TOPICS["Seguridad"] = TOPICS["Seguridad"] + ("quantum", "cuántic")
+FEEDS += [("Google News ES", "https://news.google.com/rss/search?q=bitcoin+cae+OR+sube+OR+desploma+when:1d&hl=es-419&gl=ES&ceid=ES:es-419"),
+          ("Google News cuántica", "https://news.google.com/rss/search?q=bitcoin+quantum+OR+cu%C3%A1ntica+when:1d&hl=es-419&gl=ES&ceid=ES:es-419")]
 
 
 def fetch_news():
@@ -701,11 +708,57 @@ def learn_view(st, info):
             "log": st.get("learn_log", [])[-5:], "samples": max((n for _, (h, n) in info.items()), default=0)}
 
 
+ANALYST_SYSTEM = (
+    "Eres el analista de mercado de una app sobre Bitcoin. Con los datos y titulares que recibes, escribe la lectura del mercado en español: "
+    "de 3 a 5 frases, máximo 450 caracteres. Explica qué ha pasado y por qué se mueve el precio. Si hay explicaciones enfrentadas, "
+    "menciónalas con el nombre de la fuente. Separa los hechos de las hipótesis. No des consejos de inversión ni predicciones, no pongas fechas "
+    "ni horas, no uses markdown y no inventes datos que no estén en lo recibido o en tus búsquedas. Si no hay nada nuevo respecto a la lectura "
+    "anterior, resume el estado actual con otras palabras. Responde solo con la lectura final.")
+
+
+def moves(p, r4):
+    m24 = (r4[-1][4] / r4[-7][4] - 1) * 100 if len(r4) > 7 else (p[-1] / p[-2] - 1) * 100
+    m7 = (p[-1] / p[-8] - 1) * 100 if len(p) > 8 else 0.0
+    return m24, m7
+
+
+def analyst_prompt(sc, W, score, action, p, rd, r4, fg, items, why, prev_text):
+    rows, price = r4 or rd, p[-1]
+    m24, m7 = moves(p, r4)
+    sup, res = key_levels(rows, price)
+    ctx = [PHR[k][0 if sc[k] > 0 else 1] for k in sorted((k for k in ("funding", "ls", "oi", "nasdaq", "dxy") if k in sc and abs(sc[k]) >= .3),
+                                                         key=lambda k: -abs(sc[k] * W.get(k, 0)))[:3]]
+    lim = (now() - dt.timedelta(hours=18)).isoformat()
+    hs = [i for i in sorted(items, key=lambda i: i["ts"], reverse=True) if i["ts"] >= lim][:14]
+    lines = [f"Precio de BTC: {price:,.0f} USD. Cambio en 24 h: {m24:+.1f} %. En 7 días: {m7:+.1f} %.",
+             f"Soporte cercano {sup:,.0f}, resistencia {res:,.0f}. Puntuación técnica de la app: {score} (de -100 a 100); estado de la señal: {action}."]
+    if fg is not None: lines.append(f"Miedo y Codicia: {fg} ({fg_word(fg)}).")
+    if ctx: lines.append("Contexto de derivados y mercados: " + "; ".join(ctx) + ".")
+    if why: lines.append("Bloqueo activo: " + why[0] + ".")
+    lines += [halving_ctx(now().date()), "Titulares recientes (fuente: titular):"] + [f"- {i['source']}: {i['text'][:160]}" for i in hs]
+    if prev_text: lines += ["", "Lectura anterior: " + prev_text]
+    return "\n".join(lines)
+
+
+def analyst_read(prompt, search=False):
+    """Lectura escrita por Claude (API de Anthropic). Requiere el secreto ANTHROPIC_API_KEY. Con search=True puede buscar en la web la causa de un movimiento fuerte."""
+    key = os.getenv("ANTHROPIC_API_KEY")
+    if not key: return None
+    body = {"model": os.getenv("READ_MODEL") or "claude-haiku-5-5", "max_tokens": 900, "system": ANALYST_SYSTEM,
+            "messages": [{"role": "user", "content": prompt}]}
+    if search and os.getenv("READ_SEARCH") != "0":
+        body["tools"] = [{"type": "web_search_20250305", "name": "web_search", "max_uses": 3}]
+    req = urllib.request.Request("https://api.anthropic.com/v1/messages", data=json.dumps(body).encode(),
+                                 headers={"x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"})
+    r = json.loads(urllib.request.urlopen(req, timeout=120).read())
+    txt = " ".join(b_.get("text", "") for b_ in r.get("content", []) if b_.get("type") == "text").replace("**", "").strip()
+    return txt[:700] or None
+
+
 def build_read(sc, W, score, action, p, rd, r4, fg, items, why, prev):
     """Lectura breve del mercado (pestaña Gráfico): el texto solo cambia cuando cambia algo relevante."""
     rows, price = r4 or rd, p[-1]
-    m24 = (r4[-1][4] / r4[-7][4] - 1) * 100 if len(r4) > 7 else (p[-1] / p[-2] - 1) * 100
-    m7 = (p[-1] / p[-8] - 1) * 100 if len(p) > 8 else 0.0
+    m24, m7 = moves(p, r4)
     mw = lambda x: "sube con fuerza" if x >= 3 else "sube" if x >= 1 else "cae con fuerza" if x <= -3 else "baja" if x <= -1 else "se mantiene lateral"
     sup, res = key_levels(rows, price)
     above = price > ema([r[4] for r in rows], 50)[-1]
@@ -716,6 +769,10 @@ def build_read(sc, W, score, action, p, rd, r4, fg, items, why, prev):
     tone = "" if nws is None else "positivas" if nws > .2 else "negativas" if nws < -.2 else "mixtas"
     facts = {"a": action, "b": bias, "m24": mw(m24), "m7": mw(m7), "z": zone, "e": bool(above),
              "f": fg_word(fg) if fg is not None else "", "n": tone, "g": why[0] if why else ""}
+    now_ = now()
+    hl = next((i for i in sorted(items, key=lambda i: i["ts"], reverse=True)
+               if i["impact"] and (now_ - dt.datetime.fromisoformat(i["ts"])).total_seconds() < 12 * 3600), None)
+    facts["h"] = norm(hl["text"])[:30] if hl else ""
     n = lambda v: f"{v:,.0f}".replace(",", ".")
     part = lambda x: mw(x) if mw(x) == "se mantiene lateral" else f"{mw(x)} {abs(x):.1f} %".replace(".", ",")
     pos = "por encima" if above else "por debajo"
@@ -727,8 +784,10 @@ def build_read(sc, W, score, action, p, rd, r4, fg, items, why, prev):
               "neutral": "Las señales no tienen una dirección clara.", "bajista leve": "Las señales se inclinan a la baja sin llegar a dar venta.",
               "bajista fuerte": "Las señales apuntan claramente a la baja."}[bias])
     if why: t.append("Ojo: " + why[0] + ".")
+    if hl: t.append(f"Titular destacado ({hl['source']}): {hl['text'][:110]}.")
     if prev:
         ch = []
+        if facts["h"] and prev.get("h") != facts["h"]: ch.append("hay un titular nuevo de alto impacto")
         if prev.get("a") != action: ch.append(f"la señal pasó a {action}")
         if prev.get("b") != bias: ch.append(f"el sesgo pasó a {bias}")
         if prev.get("m24") != facts["m24"]: ch.append(f"el precio ahora {facts['m24']} en 24 h")
@@ -1074,8 +1133,19 @@ def main():
     except Exception as e: print("comparativa", e)
     write_pwa()
     write_candles(rd, r4, r1, r15)
-    rtext, rfacts = build_read(sc, {**w, **xw}, score, action, p, rd, r4, fg, items, why, st.get("read", {}).get("facts"))
-    if st.get("read", {}).get("facts") != rfacts: st["read"] = {"facts": rfacts, "text": rtext}
+    prevr = st.get("read", {})
+    rtext, rfacts = build_read(sc, {**w, **xw}, score, action, p, rd, r4, fg, items, why, prevr.get("facts"))
+    if prevr.get("facts") != rfacts:
+        used, tday = st.setdefault("llm", {"day": "", "n": 0}), now().strftime("%Y-%m-%d")
+        if used["day"] != tday: used["day"], used["n"] = tday, 0
+        txt = None
+        if os.getenv("ANTHROPIC_API_KEY") and used["n"] < int(os.getenv("READ_MAX_DAY") or 12):
+            try:
+                txt = analyst_read(analyst_prompt(sc, {**w, **xw}, score, action, p, rd, r4, fg, items, why, prevr.get("text")),
+                                   search=rfacts["m24"] in ("cae con fuerza", "sube con fuerza") or bool(rfacts["h"]))
+                used["n"] += 1
+            except Exception as e: print("Analista falló:", e)
+        st["read"] = {"facts": rfacts, "text": txt or rtext, "ai": bool(txt)}
     write_feed(items, {"read": st["read"]["text"], "learn": learn_view(st, xinfo), "expl": expl, "lv": ({k: round(v) for k, v in lv.items()} if lv else None), "gates": why, "price": p[-1], "score": score, "action": action, "fg": fg, "acc": [tot, ok],
                        "weights": {k: round(v, 3) for k, v in w.items()}}, sigs)
     st["weights"] = {k: round(v, 3) for k, v in w.items()}
