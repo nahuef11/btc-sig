@@ -1314,7 +1314,8 @@
    "ts": "2026-11-27T20:57:33+00:00",
    "price": 59764.6,
    "score": -25,
-   "action": "ESPERAR"
+   "action": "ESPERAR",
+   "ret": -0.1976
   },
   {
    "ts": "2026-11-27T21:56:18+00:00",
@@ -1945,6 +1946,12 @@
    "price": 48523.8,
    "score": -75,
    "action": "ESPERAR"
+  },
+  {
+   "ts": "2026-12-04T21:52:55+00:00",
+   "price": 47954.9,
+   "score": -75,
+   "action": "ESPERAR"
   }
  ],
  "weights": {
@@ -1956,10 +1963,6 @@
   "news": 0.119
  },
  "oi": [
-  [
-   "2026-11-29T22:47:50+00:00",
-   3166936.9800000107
-  ],
   [
    "2026-11-29T23:46:31+00:00",
    3120023.480000011
@@ -2195,6 +2198,10 @@
   [
    "2026-12-04T20:35:29+00:00",
    3760016.2700000186
+  ],
+  [
+   "2026-12-04T21:52:55+00:00",
+   3777288.63000002
   ]
  ],
  "learn": {
@@ -2339,14 +2346,14 @@
    "b": "bajista fuerte",
    "m24": "cae con fuerza",
    "m7": "cae con fuerza",
-   "z": "medio",
+   "z": "soporte",
    "e": false,
    "f": "miedo extremo",
    "n": "negativas",
    "g": "el mercado est\u00e1 demasiado agitado ahora mismo",
-   "h": "bitcoinsedesploma17enlasemanay"
+   "h": "fincendelaysmexctransferbanby3"
   },
-  "text": "BTC cae con fuerza 8,0 % en 24 h y cae con fuerza 18,9 % en la semana. Cotiza por debajo de su media de corto plazo; soporte en 47.419 y resistencia en 60.682. Las se\u00f1ales apuntan claramente a la baja. Ojo: el mercado est\u00e1 demasiado agitado ahora mismo. Titular destacado (Ambito): Bitcoin se desploma 17% en la semana y perfora los u$s50.000, su nivel m\u00e1s bajo en 28 meses - Ambito. Novedad: hay un titular nuevo de alto impacto.",
+  "text": "BTC cae con fuerza 9,1 % en 24 h y cae con fuerza 19,9 % en la semana. Cotiza por debajo de su media de corto plazo, cerca del soporte 47.419. Las se\u00f1ales apuntan claramente a la baja. Ojo: el mercado est\u00e1 demasiado agitado ahora mismo. Titular destacado (Cointelegraph): FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution. Novedad: hay un titular nuevo de alto impacto; el precio lleg\u00f3 cerca del soporte.",
   "ai": false
  },
  "paper": {
@@ -2419,10 +2426,10 @@
    [
     "2026-12-04",
     10000.0,
-    7993.79
+    7882.6
    ]
   ],
-  "eur": 44945.8,
+  "eur": 44320.6,
   "last_sum": "2026-12-04"
  },
  "llm": {
