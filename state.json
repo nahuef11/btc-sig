@@ -1321,7 +1321,8 @@
    "ts": "2026-11-27T21:56:18+00:00",
    "price": 59762.7,
    "score": -25,
-   "action": "ESPERAR"
+   "action": "ESPERAR",
+   "ret": -0.2344
   },
   {
    "ts": "2026-11-27T22:57:25+00:00",
@@ -1952,6 +1953,12 @@
    "price": 47954.9,
    "score": -75,
    "action": "ESPERAR"
+  },
+  {
+   "ts": "2026-12-04T22:55:09+00:00",
+   "price": 45755.0,
+   "score": -76,
+   "action": "ESPERAR"
   }
  ],
  "weights": {
@@ -1963,10 +1970,6 @@
   "news": 0.119
  },
  "oi": [
-  [
-   "2026-11-29T23:46:31+00:00",
-   3120023.480000011
-  ],
   [
    "2026-11-30T01:13:05+00:00",
    3145724.4500000137
@@ -2202,6 +2205,10 @@
   [
    "2026-12-04T21:52:55+00:00",
    3777288.63000002
+  ],
+  [
+   "2026-12-04T22:55:08+00:00",
+   3551272.560000015
   ]
  ],
  "learn": {
@@ -2346,14 +2353,14 @@
    "b": "bajista fuerte",
    "m24": "cae con fuerza",
    "m7": "cae con fuerza",
-   "z": "soporte",
+   "z": "medio",
    "e": false,
    "f": "miedo extremo",
    "n": "negativas",
    "g": "el mercado est\u00e1 demasiado agitado ahora mismo",
-   "h": "fincendelaysmexctransferbanby3"
+   "h": "trumpmediacouldgetrektasbitcoi"
   },
-  "text": "BTC cae con fuerza 9,1 % en 24 h y cae con fuerza 19,9 % en la semana. Cotiza por debajo de su media de corto plazo, cerca del soporte 47.419. Las se\u00f1ales apuntan claramente a la baja. Ojo: el mercado est\u00e1 demasiado agitado ahora mismo. Titular destacado (Cointelegraph): FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution. Novedad: hay un titular nuevo de alto impacto; el precio lleg\u00f3 cerca del soporte.",
+  "text": "BTC cae con fuerza 13,2 % en 24 h y cae con fuerza 23,6 % en la semana. Cotiza por debajo de su media de corto plazo; soporte en 44.888 y resistencia en 60.682. Las se\u00f1ales apuntan claramente a la baja. Ojo: el mercado est\u00e1 demasiado agitado ahora mismo. Titular destacado (Decrypt): Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels. Novedad: hay un titular nuevo de alto impacto.",
   "ai": false
  },
  "paper": {
@@ -2426,10 +2433,10 @@
    [
     "2026-12-04",
     10000.0,
-    7882.6
+    7578.62
    ]
   ],
-  "eur": 44320.6,
+  "eur": 42611.5,
   "last_sum": "2026-12-04"
  },
  "llm": {
