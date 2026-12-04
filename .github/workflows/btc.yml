@@ -28,6 +28,9 @@ jobs:
           REPORT_HOURS: ${{ vars.REPORT_HOURS }}
           SIM_CAPITAL: ${{ vars.SIM_CAPITAL }}
           SIM_HOUR: ${{ vars.SIM_HOUR }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          READ_MODEL: ${{ vars.READ_MODEL }}
+          READ_MAX_DAY: ${{ vars.READ_MAX_DAY }}
           X_API_KEY: ${{ secrets.X_API_KEY }}
           X_API_SECRET: ${{ secrets.X_API_SECRET }}
           X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
