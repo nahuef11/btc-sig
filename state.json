@@ -1286,7 +1286,8 @@
    "ts": "2026-11-27T15:59:59+00:00",
    "price": 60087.9,
    "score": -20,
-   "action": "ESPERAR"
+   "action": "ESPERAR",
+   "ret": -0.1582
   },
   {
    "ts": "2026-11-27T17:07:49+00:00",
@@ -1911,6 +1912,12 @@
    "price": 51330.6,
    "score": -65,
    "action": "ESPERAR"
+  },
+  {
+   "ts": "2026-12-04T17:02:33+00:00",
+   "price": 50580.6,
+   "score": -67,
+   "action": "ESPERAR"
   }
  ],
  "weights": {
@@ -1922,10 +1929,6 @@
   "news": 0.117
  },
  "oi": [
-  [
-   "2026-11-29T17:46:03+00:00",
-   3227917.110000014
-  ],
   [
    "2026-11-29T18:51:27+00:00",
    3194106.9900000137
@@ -2161,6 +2164,10 @@
   [
    "2026-12-04T15:08:11+00:00",
    3706733.8100000196
+  ],
+  [
+   "2026-12-04T17:02:33+00:00",
+   3699390.670000021
   ]
  ],
  "learn": {
@@ -2303,7 +2310,7 @@
   "facts": {
    "a": "ESPERAR",
    "b": "bajista fuerte",
-   "m24": "cae con fuerza",
+   "m24": "baja",
    "m7": "cae con fuerza",
    "z": "soporte",
    "e": false,
@@ -2311,7 +2318,7 @@
    "n": "negativas",
    "g": "el mercado est\u00e1 demasiado agitado ahora mismo"
   },
-  "text": "BTC cae con fuerza 6,0 % en 24 h y cae con fuerza 14,3 % en la semana. Cotiza por debajo de su media de corto plazo, cerca del soporte 50.732. Las se\u00f1ales apuntan claramente a la baja. Ojo: el mercado est\u00e1 demasiado agitado ahora mismo. Novedad: el precio lleg\u00f3 cerca del soporte."
+  "text": "BTC baja 1,4 % en 24 h y cae con fuerza 15,5 % en la semana. Cotiza por debajo de su media de corto plazo, cerca del soporte 50.019. Las se\u00f1ales apuntan claramente a la baja. Ojo: el mercado est\u00e1 demasiado agitado ahora mismo. Novedad: el precio ahora baja en 24 h."
  },
  "paper": {
   "open": null,
@@ -2383,10 +2390,10 @@
    [
     "2026-12-04",
     10000.0,
-    8431.63
+    8307.38
    ]
   ],
-  "eur": 47407.6,
+  "eur": 46709.0,
   "last_sum": "2026-12-03"
  }
 }
