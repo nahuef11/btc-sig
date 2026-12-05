@@ -1405,7 +1405,8 @@
    "ts": "2026-11-28T11:49:48+00:00",
    "price": 59177.3,
    "score": -20,
-   "action": "ESPERAR"
+   "action": "ESPERAR",
+   "ret": -0.2691
   },
   {
    "ts": "2026-11-28T12:58:21+00:00",
@@ -2030,6 +2031,12 @@
    "price": 43478.2,
    "score": -73,
    "action": "ESPERAR"
+  },
+  {
+   "ts": "2026-12-05T11:53:44+00:00",
+   "price": 43255.1,
+   "score": -73,
+   "action": "ESPERAR"
   }
  ],
  "weights": {
@@ -2041,10 +2048,6 @@
   "news": 0.122
  },
  "oi": [
-  [
-   "2026-11-30T18:04:26+00:00",
-   3348116.120000015
-  ],
   [
    "2026-11-30T19:09:37+00:00",
    3380434.2200000146
@@ -2280,6 +2283,10 @@
   [
    "2026-12-05T10:55:48+00:00",
    3220680.910000011
+  ],
+  [
+   "2026-12-05T11:53:44+00:00",
+   3233735.78000001
   ]
  ],
  "learn": {
@@ -2429,9 +2436,9 @@
    "f": "miedo extremo",
    "n": "negativas",
    "g": "el mercado est\u00e1 demasiado agitado ahora mismo",
-   "h": "aidriveninflationpressuresfede"
+   "h": "esnvidiaelprximoenronlaaccinse"
   },
-  "text": "BTC cae con fuerza 12,9 % en 24 h y cae con fuerza 25,1 % en la semana. Cotiza por debajo de su media de corto plazo; soporte en 42.500 y resistencia en 60.682. Las se\u00f1ales apuntan claramente a la baja. Ojo: el mercado est\u00e1 demasiado agitado ahora mismo. Titular destacado (Crypto Briefing): AI-driven inflation pressures Federal Reserve on rate decisions - Crypto Briefing. Novedad: hay un titular nuevo de alto impacto.",
+  "text": "BTC cae con fuerza 15,2 % en 24 h y cae con fuerza 27,1 % en la semana. Cotiza por debajo de su media de corto plazo; soporte en 41.978 y resistencia en 60.682. Las se\u00f1ales apuntan claramente a la baja. Ojo: el mercado est\u00e1 demasiado agitado ahora mismo. Titular destacado (BeInCrypto): \u00bfEs Nvidia el pr\u00f3ximo Enron? La acci\u00f3n se desploma tras su primer informe fallido en 20 a\u00f1os - BeInCrypto. Novedad: hay un titular nuevo de alto impacto.",
   "ai": false
  },
  "paper": {
@@ -2509,10 +2516,10 @@
    [
     "2026-12-05",
     10000.0,
-    7173.05
+    7130.9
    ]
   ],
-  "eur": 40331.1,
+  "eur": 40094.1,
   "last_sum": "2026-12-04"
  },
  "llm": {
