@@ -1349,7 +1349,8 @@
    "ts": "2026-11-28T02:52:51+00:00",
    "price": 59910.9,
    "score": -11,
-   "action": "ESPERAR"
+   "action": "ESPERAR",
+   "ret": -0.2663
   },
   {
    "ts": "2026-11-28T03:56:12+00:00",
@@ -1974,6 +1975,12 @@
    "price": 44535.8,
    "score": -76,
    "action": "ESPERAR"
+  },
+  {
+   "ts": "2026-12-05T02:58:43+00:00",
+   "price": 43957.3,
+   "score": -77,
+   "action": "ESPERAR"
   }
  ],
  "weights": {
@@ -1985,10 +1992,6 @@
   "news": 0.12
  },
  "oi": [
-  [
-   "2026-11-30T04:12:23+00:00",
-   3185892.2600000114
-  ],
   [
    "2026-11-30T06:17:09+00:00",
    3205666.7700000126
@@ -2224,6 +2227,10 @@
   [
    "2026-12-05T01:22:19+00:00",
    3313012.410000011
+  ],
+  [
+   "2026-12-05T02:58:43+00:00",
+   3276039.1600000095
   ]
  ],
  "learn": {
@@ -2373,9 +2380,9 @@
    "f": "miedo extremo",
    "n": "negativas",
    "g": "el mercado est\u00e1 demasiado agitado ahora mismo",
-   "h": "bitcoincaepordebajodelos43000d"
+   "h": "adambacksaysbitcoinsquantumres"
   },
-  "text": "BTC cae con fuerza 14,3 % en 24 h y cae con fuerza 24,9 % en la semana. Cotiza por debajo de su media de corto plazo; soporte en 42.500 y resistencia en 60.682. Las se\u00f1ales apuntan claramente a la baja. Ojo: el mercado est\u00e1 demasiado agitado ahora mismo. Titular destacado (ACN | Ahora C\u00f3rdoba Noticias): Bitcoin cae por debajo de los 43.000 d\u00f3lares a medida que aumentan los temores sobre la computaci\u00f3n cu\u00e1ntica -. Novedad: hay un titular nuevo de alto impacto.",
+  "text": "BTC cae con fuerza 15,4 % en 24 h y cae con fuerza 25,9 % en la semana. Cotiza por debajo de su media de corto plazo; soporte en 42.500 y resistencia en 60.682. Las se\u00f1ales apuntan claramente a la baja. Ojo: el mercado est\u00e1 demasiado agitado ahora mismo. Titular destacado (Bitcoin Magazine): Adam Back Says Bitcoin\u2019s Quantum Response Is \u2018Under Control\u2019 After Selloff. Novedad: hay un titular nuevo de alto impacto.",
   "ai": false
  },
  "paper": {
@@ -2453,10 +2460,10 @@
    [
     "2026-12-05",
     10000.0,
-    7349.57
+    7245.08
    ]
   ],
-  "eur": 41323.6,
+  "eur": 40736.1,
   "last_sum": "2026-12-04"
  },
  "llm": {
