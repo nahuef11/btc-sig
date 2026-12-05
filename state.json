@@ -1461,7 +1461,8 @@
    "ts": "2026-11-28T19:53:46+00:00",
    "price": 59298.1,
    "score": -20,
-   "action": "ESPERAR"
+   "action": "ESPERAR",
+   "ret": -0.2756
   },
   {
    "ts": "2026-11-28T20:48:10+00:00",
@@ -2080,6 +2081,12 @@
    "price": 43536.8,
    "score": -73,
    "action": "ESPERAR"
+  },
+  {
+   "ts": "2026-12-05T19:56:15+00:00",
+   "price": 42957.5,
+   "score": -73,
+   "action": "ESPERAR"
   }
  ],
  "weights": {
@@ -2091,10 +2098,6 @@
   "news": 0.124
  },
  "oi": [
-  [
-   "2026-12-01T06:16:44+00:00",
-   3379134.270000016
-  ],
   [
    "2026-12-01T09:39:51+00:00",
    3421314.1400000174
@@ -2330,6 +2333,10 @@
   [
    "2026-12-05T18:52:14+00:00",
    3179454.780000007
+  ],
+  [
+   "2026-12-05T19:56:15+00:00",
+   3178105.9300000076
   ]
  ],
  "learn": {
@@ -2479,9 +2486,9 @@
    "f": "miedo extremo",
    "n": "negativas",
    "g": "el mercado est\u00e1 demasiado agitado ahora mismo",
-   "h": "bitcoinllegadesplomarseun20en2"
+   "h": "analistawillywoovende80desubit"
   },
-  "text": "BTC cae con fuerza 10,6 % en 24 h y cae con fuerza 26,6 % en la semana. Cotiza por debajo de su media de corto plazo; soporte en 40.703 y resistencia en 60.682. Las se\u00f1ales apuntan claramente a la baja. Ojo: el mercado est\u00e1 demasiado agitado ahora mismo. Titular destacado (Perfil): Bitcoin lleg\u00f3 a desplomarse un 20% en 24 horas por el temor a que la inteligencia artificial y la computaci\u00f3n . Novedad: hay un titular nuevo de alto impacto.",
+  "text": "BTC cae con fuerza 11,8 % en 24 h y cae con fuerza 27,6 % en la semana. Cotiza por debajo de su media de corto plazo; soporte en 40.703 y resistencia en 60.682. Las se\u00f1ales apuntan claramente a la baja. Ojo: el mercado est\u00e1 demasiado agitado ahora mismo. Titular destacado (DiarioBitcoin): Analista Willy Woo vende 80% de su Bitcoin por temor a la IA y la computaci\u00f3n cu\u00e1ntica - DiarioBitcoin. Novedad: hay un titular nuevo de alto impacto.",
   "ai": false
  },
  "paper": {
@@ -2559,11 +2566,11 @@
    [
     "2026-12-05",
     10000.0,
-    7183.42
+    7082.8
    ]
   ],
-  "eur": 40389.4,
-  "last_sum": "2026-12-04"
+  "eur": 39823.7,
+  "last_sum": "2026-12-05"
  },
  "llm": {
   "day": "2026-12-05",
