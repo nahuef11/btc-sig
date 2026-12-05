@@ -1363,7 +1363,8 @@
    "ts": "2026-11-28T04:59:56+00:00",
    "price": 59938.2,
    "score": -12,
-   "action": "ESPERAR"
+   "action": "ESPERAR",
+   "ret": -0.2525
   },
   {
    "ts": "2026-11-28T05:58:43+00:00",
@@ -1988,6 +1989,12 @@
    "price": 44018.0,
    "score": -77,
    "action": "ESPERAR"
+  },
+  {
+   "ts": "2026-12-05T05:02:25+00:00",
+   "price": 44806.0,
+   "score": -77,
+   "action": "ESPERAR"
   }
  ],
  "weights": {
@@ -1999,10 +2006,6 @@
   "news": 0.12
  },
  "oi": [
-  [
-   "2026-11-30T08:45:39+00:00",
-   3233324.6900000116
-  ],
   [
    "2026-11-30T10:22:50+00:00",
    3232430.8900000127
@@ -2238,6 +2241,10 @@
   [
    "2026-12-05T04:01:46+00:00",
    3325706.68000001
+  ],
+  [
+   "2026-12-05T05:02:24+00:00",
+   3326657.910000007
   ]
  ],
  "learn": {
@@ -2387,9 +2394,9 @@
    "f": "miedo extremo",
    "n": "negativas",
    "g": "el mercado est\u00e1 demasiado agitado ahora mismo",
-   "h": "adambacksaysbitcoinsquantumres"
+   "h": "bitcoinisunderpressureaheadofa"
   },
-  "text": "BTC cae con fuerza 15,4 % en 24 h y cae con fuerza 25,9 % en la semana. Cotiza por debajo de su media de corto plazo; soporte en 42.500 y resistencia en 60.682. Las se\u00f1ales apuntan claramente a la baja. Ojo: el mercado est\u00e1 demasiado agitado ahora mismo. Titular destacado (Bitcoin Magazine): Adam Back Says Bitcoin\u2019s Quantum Response Is \u2018Under Control\u2019 After Selloff. Novedad: hay un titular nuevo de alto impacto.",
+  "text": "BTC cae con fuerza 11,4 % en 24 h y cae con fuerza 24,5 % en la semana. Cotiza por debajo de su media de corto plazo; soporte en 42.500 y resistencia en 60.682. Las se\u00f1ales apuntan claramente a la baja. Ojo: el mercado est\u00e1 demasiado agitado ahora mismo. Titular destacado (Pluang): Bitcoin is under pressure ahead of a Fed rate d... - Pluang. Novedad: hay un titular nuevo de alto impacto.",
   "ai": false
  },
  "paper": {
@@ -2467,10 +2474,10 @@
    [
     "2026-12-05",
     10000.0,
-    7245.56
+    7369.15
    ]
   ],
-  "eur": 40738.8,
+  "eur": 41433.7,
   "last_sum": "2026-12-04"
  },
  "llm": {
