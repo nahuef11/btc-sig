@@ -2002,6 +2002,12 @@
    "price": 44215.8,
    "score": -77,
    "action": "ESPERAR"
+  },
+  {
+   "ts": "2026-12-05T07:10:27+00:00",
+   "price": 44785.4,
+   "score": -74,
+   "action": "ESPERAR"
   }
  ],
  "weights": {
@@ -2013,10 +2019,6 @@
   "news": 0.121
  },
  "oi": [
-  [
-   "2026-11-30T12:02:19+00:00",
-   3214484.450000013
-  ],
   [
    "2026-11-30T13:17:08+00:00",
    3214045.8300000113
@@ -2252,6 +2254,10 @@
   [
    "2026-12-05T06:00:00+00:00",
    3314657.56000001
+  ],
+  [
+   "2026-12-05T07:10:27+00:00",
+   3345053.0500000087
   ]
  ],
  "learn": {
@@ -2401,9 +2407,9 @@
    "f": "miedo extremo",
    "n": "negativas",
    "g": "el mercado est\u00e1 demasiado agitado ahora mismo",
-   "h": "bitcoinisunderpressureaheadofa"
+   "h": "anchoragesaysitnevercustodiedt"
   },
-  "text": "BTC cae con fuerza 11,4 % en 24 h y cae con fuerza 24,5 % en la semana. Cotiza por debajo de su media de corto plazo; soporte en 42.500 y resistencia en 60.682. Las se\u00f1ales apuntan claramente a la baja. Ojo: el mercado est\u00e1 demasiado agitado ahora mismo. Titular destacado (Pluang): Bitcoin is under pressure ahead of a Fed rate d... - Pluang. Novedad: hay un titular nuevo de alto impacto.",
+  "text": "BTC cae con fuerza 11,4 % en 24 h y cae con fuerza 24,5 % en la semana. Cotiza por debajo de su media de corto plazo; soporte en 42.500 y resistencia en 60.682. Las se\u00f1ales apuntan claramente a la baja. Ojo: el mercado est\u00e1 demasiado agitado ahora mismo. Titular destacado (bloomingbit): Anchorage Says It Never Custodied Trump Media Bitcoin, Contradicting SEC Filings - bloomingbit. Novedad: hay un titular nuevo de alto impacto.",
   "ai": false
  },
  "paper": {
@@ -2481,10 +2487,10 @@
    [
     "2026-12-05",
     10000.0,
-    7280.67
+    7373.11
    ]
   ],
-  "eur": 40936.2,
+  "eur": 41456.0,
   "last_sum": "2026-12-04"
  },
  "llm": {
