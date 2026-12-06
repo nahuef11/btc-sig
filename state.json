@@ -1580,13 +1580,15 @@
    "ts": "2026-11-29T14:53:46+00:00",
    "price": 59879.2,
    "score": -17,
-   "action": "ESPERAR"
+   "action": "ESPERAR",
+   "ret": -0.223
   },
   {
    "ts": "2026-11-29T15:45:23+00:00",
    "price": 59941.2,
    "score": -17,
-   "action": "ESPERAR"
+   "action": "ESPERAR",
+   "ret": -0.2238
   },
   {
    "ts": "2026-11-29T16:47:52+00:00",
@@ -2205,6 +2207,12 @@
    "price": 46016.8,
    "score": -73,
    "action": "ESPERAR"
+  },
+  {
+   "ts": "2026-12-06T15:46:59+00:00",
+   "price": 46525.3,
+   "score": -72,
+   "action": "ESPERAR"
   }
  ],
  "weights": {
@@ -2216,10 +2224,6 @@
   "news": 0.126
  },
  "oi": [
-  [
-   "2026-12-03T03:37:51+00:00",
-   3391749.030000017
-  ],
   [
    "2026-12-03T06:21:01+00:00",
    3511985.840000017
@@ -2455,6 +2459,10 @@
   [
    "2026-12-06T14:51:00+00:00",
    3057408.690000008
+  ],
+  [
+   "2026-12-06T15:46:59+00:00",
+   3073234.9700000077
   ]
  ],
  "learn": {
@@ -2604,9 +2612,9 @@
    "f": "miedo extremo",
    "n": "negativas",
    "g": "el mercado est\u00e1 demasiado agitado ahora mismo",
-   "h": "resumensemanalbitcoinsedesplom"
+   "h": "ladefensacunticadelbitcoinavan"
   },
-  "text": "BTC sube con fuerza 8,8 % en 24 h y cae con fuerza 23,4 % en la semana. Cotiza por debajo de su media de corto plazo; soporte en 40.703 y resistencia en 60.682. Las se\u00f1ales apuntan claramente a la baja. Ojo: el mercado est\u00e1 demasiado agitado ahora mismo. Titular destacado (DiarioBitcoin): Resumen semanal: Bitcoin se desploma a USD $41.000, alerta cu\u00e1ntica y monedas de la era Satoshi despiertan - D. Novedad: hay un titular nuevo de alto impacto.",
+  "text": "BTC sube con fuerza 10,2 % en 24 h y cae con fuerza 22,4 % en la semana. Cotiza por debajo de su media de corto plazo; soporte en 40.703 y resistencia en 60.682. Las se\u00f1ales apuntan claramente a la baja. Ojo: el mercado est\u00e1 demasiado agitado ahora mismo. Titular destacado (Bitcoin News): La defensa cu\u00e1ntica del bitcoin avanza tras pruebas de grandes mineros - Bitcoin News. Novedad: hay un titular nuevo de alto impacto.",
   "ai": false
  },
  "paper": {
@@ -2689,10 +2697,10 @@
    [
     "2026-12-06",
     10000.0,
-    7587.06
+    7675.4
    ]
   ],
-  "eur": 42658.9,
+  "eur": 43155.6,
   "last_sum": "2026-12-05"
  },
  "llm": {
