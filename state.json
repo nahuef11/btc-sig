@@ -1538,7 +1538,8 @@
    "ts": "2026-11-29T08:52:00+00:00",
    "price": 58712.2,
    "score": -25,
-   "action": "ESPERAR"
+   "action": "ESPERAR",
+   "ret": -0.2511
   },
   {
    "ts": "2026-11-29T09:54:17+00:00",
@@ -2157,6 +2158,12 @@
    "price": 43406.3,
    "score": -76,
    "action": "ESPERAR"
+  },
+  {
+   "ts": "2026-12-06T08:52:29+00:00",
+   "price": 43971.3,
+   "score": -75,
+   "action": "ESPERAR"
   }
  ],
  "weights": {
@@ -2168,10 +2175,6 @@
   "news": 0.127
  },
  "oi": [
-  [
-   "2026-12-02T10:33:45+00:00",
-   3364987.8700000155
-  ],
   [
    "2026-12-02T13:07:33+00:00",
    3379066.8700000145
@@ -2407,6 +2410,10 @@
   [
    "2026-12-06T07:09:54+00:00",
    3236425.640000009
+  ],
+  [
+   "2026-12-06T08:52:29+00:00",
+   3243205.830000009
   ]
  ],
  "learn": {
@@ -2549,7 +2556,7 @@
   "facts": {
    "a": "ESPERAR",
    "b": "bajista fuerte",
-   "m24": "cae con fuerza",
+   "m24": "sube",
    "m7": "cae con fuerza",
    "z": "medio",
    "e": false,
@@ -2558,7 +2565,7 @@
    "g": "el mercado est\u00e1 demasiado agitado ahora mismo",
    "h": "pnicocunticolapeorsemanadelbit"
   },
-  "text": "BTC cae con fuerza 3,1 % en 24 h y cae con fuerza 27,6 % en la semana. Cotiza por debajo de su media de corto plazo; soporte en 40.703 y resistencia en 60.682. Las se\u00f1ales apuntan claramente a la baja. Ojo: el mercado est\u00e1 demasiado agitado ahora mismo. Titular destacado (La Prensa Digital): P\u00e1nico cu\u00e1ntico: la peor semana del bitcoin en cuatro a\u00f1os - La Prensa Digital. Novedad: hay un titular nuevo de alto impacto; el precio ahora cae con fuerza en 24 h.",
+  "text": "BTC sube 1,3 % en 24 h y cae con fuerza 26,7 % en la semana. Cotiza por debajo de su media de corto plazo; soporte en 40.703 y resistencia en 60.682. Las se\u00f1ales apuntan claramente a la baja. Ojo: el mercado est\u00e1 demasiado agitado ahora mismo. Titular destacado (La Prensa Digital): P\u00e1nico cu\u00e1ntico: la peor semana del bitcoin en cuatro a\u00f1os - La Prensa Digital. Novedad: el precio ahora sube en 24 h.",
   "ai": false
  },
  "paper": {
@@ -2641,10 +2648,10 @@
    [
     "2026-12-06",
     10000.0,
-    7158.89
+    7256.37
    ]
   ],
-  "eur": 40251.5,
+  "eur": 40799.6,
   "last_sum": "2026-12-05"
  },
  "llm": {
