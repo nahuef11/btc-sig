@@ -2380,21 +2380,23 @@
    "price": 47495.1,
    "score": -71,
    "action": "ESPERAR"
+  },
+  {
+   "ts": "2026-12-08T01:13:58+00:00",
+   "price": 47013.4,
+   "score": -74,
+   "action": "ESPERAR"
   }
  ],
  "weights": {
   "rsi": 0.0,
-  "macd": 0.379,
-  "trend": 0.336,
+  "macd": 0.378,
+  "trend": 0.339,
   "bb": 0.0,
-  "fg": 0.089,
+  "fg": 0.088,
   "news": 0.112
  },
  "oi": [
-  [
-   "2026-12-04T23:55:13+00:00",
-   3321635.3700000104
-  ],
   [
    "2026-12-05T01:22:19+00:00",
    3313012.410000011
@@ -2630,6 +2632,10 @@
   [
    "2026-12-07T23:59:24+00:00",
    3395979.1300000115
+  ],
+  [
+   "2026-12-08T01:13:58+00:00",
+   3351581.1300000106
   ]
  ],
  "learn": {
@@ -2772,16 +2778,16 @@
   "facts": {
    "a": "ESPERAR",
    "b": "bajista fuerte",
-   "m24": "sube",
+   "m24": "se mantiene lateral",
    "m7": "cae con fuerza",
    "z": "medio",
    "e": false,
    "f": "miedo extremo",
    "n": "negativas",
-   "g": "el mercado est\u00e1 demasiado agitado ahora mismo",
-   "h": "czadviertedeunasacudidacuntica"
+   "g": "hay una r\u00e1faga de noticias importantes y conviene esperar a que se calme",
+   "h": "bitcoinblindarunatransaccindel"
   },
-  "text": "BTC sube 2,4 % en 24 h y cae con fuerza 20,2 % en la semana. Cotiza por debajo de su media de corto plazo; soporte en 40.703 y resistencia en 48.737. Las se\u00f1ales apuntan claramente a la baja. Ojo: el mercado est\u00e1 demasiado agitado ahora mismo. Titular destacado (DiarioBitcoin): CZ advierte de una sacudida cu\u00e1ntica, pero ve criptomonedas m\u00e1s seguras a largo plazo - DiarioBitcoin. Novedad: hay un titular nuevo de alto impacto.",
+  "text": "BTC se mantiene lateral en 24 h y cae con fuerza 21,2 % en la semana. Cotiza por debajo de su media de corto plazo; soporte en 40.703 y resistencia en 48.737. Las se\u00f1ales apuntan claramente a la baja. Ojo: hay una r\u00e1faga de noticias importantes y conviene esperar a que se calme. Titular destacado (DiarioBitcoin): Bitcoin: Blindar una transacci\u00f3n de la amenaza cu\u00e1ntica baj\u00f3 de USD $200 a USD $1 - DiarioBitcoin. Novedad: hay un titular nuevo de alto impacto; el precio ahora se mantiene lateral en 24 h.",
   "ai": false
  },
  "paper": {
@@ -2870,13 +2876,18 @@
     "2026-12-07",
     10000.0,
     7774.26
+   ],
+   [
+    "2026-12-08",
+    10000.0,
+    7697.64
    ]
   ],
-  "eur": 43711.5,
+  "eur": 43280.7,
   "last_sum": "2026-12-07"
  },
  "llm": {
-  "day": "2026-12-07",
+  "day": "2026-12-08",
   "n": 0
  }
 }
