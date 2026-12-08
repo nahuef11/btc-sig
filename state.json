@@ -1790,7 +1790,8 @@
    "ts": "2026-12-01T15:11:27+00:00",
    "price": 60688.0,
    "score": 0,
-   "action": "ESPERAR"
+   "action": "ESPERAR",
+   "ret": -0.2376
   },
   {
    "ts": "2026-12-01T17:57:17+00:00",
@@ -2445,6 +2446,12 @@
    "price": 46719.7,
    "score": -70,
    "action": "ESPERAR"
+  },
+  {
+   "ts": "2026-12-08T16:07:50+00:00",
+   "price": 46269.0,
+   "score": -71,
+   "action": "ESPERAR"
   }
  ],
  "weights": {
@@ -2456,10 +2463,6 @@
   "news": 0.111
  },
  "oi": [
-  [
-   "2026-12-05T11:53:44+00:00",
-   3233735.78000001
-  ],
   [
    "2026-12-05T13:00:10+00:00",
    3276943.5400000126
@@ -2695,6 +2698,10 @@
   [
    "2026-12-08T15:04:14+00:00",
    3160113.0900000106
+  ],
+  [
+   "2026-12-08T16:07:50+00:00",
+   3146964.060000009
   ]
  ],
  "learn": {
@@ -2845,9 +2852,9 @@
    "f": "miedo extremo",
    "n": "negativas",
    "g": "hay una r\u00e1faga de noticias importantes y conviene esperar a que se calme",
-   "h": "bitcoinbouncesbutbigquestionsr"
+   "h": "ussecproposeschangestobrokerde"
   },
-  "text": "BTC baja 1,9 % en 24 h y cae con fuerza 21,7 % en la semana. Cotiza por debajo de su media de corto plazo; soporte en 40.703 y resistencia en 48.737. Las se\u00f1ales apuntan claramente a la baja. Ojo: hay una r\u00e1faga de noticias importantes y conviene esperar a que se calme. Titular destacado (Briefs Finance): Bitcoin Bounces but Big Questions Remain Ahead of the Fed - Briefs Finance. Novedad: hay un titular nuevo de alto impacto; el precio ahora baja en 24 h.",
+  "text": "BTC baja 2,9 % en 24 h y cae con fuerza 22,4 % en la semana. Cotiza por debajo de su media de corto plazo; soporte en 40.703 y resistencia en 48.737. Las se\u00f1ales apuntan claramente a la baja. Ojo: hay una r\u00e1faga de noticias importantes y conviene esperar a que se calme. Titular destacado (Reuters): US SEC proposes changes to broker-dealer rules for crypto assets - Reuters. Novedad: hay un titular nuevo de alto impacto.",
   "ai": false
  },
  "paper": {
@@ -2940,10 +2947,10 @@
    [
     "2026-12-08",
     10000.0,
-    7661.79
+    7578.34
    ]
   ],
-  "eur": 43079.1,
+  "eur": 42609.9,
   "last_sum": "2026-12-07"
  },
  "llm": {
