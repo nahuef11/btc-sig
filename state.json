@@ -1811,7 +1811,8 @@
    "ts": "2026-12-01T21:56:39+00:00",
    "price": 60320.8,
    "score": 1,
-   "action": "ESPERAR"
+   "action": "ESPERAR",
+   "ret": -0.2144
   },
   {
    "ts": "2026-12-01T23:45:03+00:00",
@@ -2478,6 +2479,12 @@
    "price": 47429.7,
    "score": -70,
    "action": "ESPERAR"
+  },
+  {
+   "ts": "2026-12-08T21:57:28+00:00",
+   "price": 47386.5,
+   "score": -68,
+   "action": "ESPERAR"
   }
  ],
  "weights": {
@@ -2489,10 +2496,6 @@
   "news": 0.111
  },
  "oi": [
-  [
-   "2026-12-05T17:48:15+00:00",
-   3222611.2500000065
-  ],
   [
    "2026-12-05T18:52:14+00:00",
    3179454.780000007
@@ -2728,6 +2731,10 @@
   [
    "2026-12-08T20:59:12+00:00",
    3075090.200000008
+  ],
+  [
+   "2026-12-08T21:57:28+00:00",
+   3076035.3900000085
   ]
  ],
  "learn": {
@@ -2878,9 +2885,9 @@
    "f": "miedo extremo",
    "n": "negativas",
    "g": "hay una r\u00e1faga de noticias importantes y conviene esperar a que se calme",
-   "h": "jordivisserbitcoinisntgoingtoz"
+   "h": "alertascriptogrficasapuranalas"
   },
-  "text": "BTC se mantiene lateral en 24 h y cae con fuerza 20,5 % en la semana. Cotiza por debajo de su media de corto plazo; soporte en 40.703 y resistencia en 48.737. Las se\u00f1ales apuntan claramente a la baja. Ojo: hay una r\u00e1faga de noticias importantes y conviene esperar a que se calme. Titular destacado (Bitcoin Magazine): Jordi Visser: Bitcoin Isn\u2019t Going to Zero, but Quantum Fear Will Hit Banks. Novedad: hay un titular nuevo de alto impacto.",
+  "text": "BTC se mantiene lateral en 24 h y cae con fuerza 20,5 % en la semana. Cotiza por debajo de su media de corto plazo; soporte en 40.703 y resistencia en 48.737. Las se\u00f1ales apuntan claramente a la baja. Ojo: hay una r\u00e1faga de noticias importantes y conviene esperar a que se calme. Titular destacado (CriptoNoticias): Alertas criptogr\u00e1ficas apuran a las altcoins ante la cu\u00e1ntica, con m\u00e1s fechas que defensas - CriptoNoticias. Novedad: hay un titular nuevo de alto impacto.",
   "ai": false
  },
  "paper": {
@@ -2973,10 +2980,10 @@
    [
     "2026-12-08",
     10000.0,
-    7766.72
+    7760.44
    ]
   ],
-  "eur": 43669.1,
+  "eur": 43633.8,
   "last_sum": "2026-12-08"
  },
  "llm": {
