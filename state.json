@@ -1839,7 +1839,8 @@
    "ts": "2026-12-02T07:17:03+00:00",
    "price": 59767.1,
    "score": 4,
-   "action": "ESPERAR"
+   "action": "ESPERAR",
+   "ret": -0.1938
   },
   {
    "ts": "2026-12-02T10:33:46+00:00",
@@ -2518,21 +2519,23 @@
    "price": 47587.1,
    "score": -72,
    "action": "ESPERAR"
+  },
+  {
+   "ts": "2026-12-09T07:48:05+00:00",
+   "price": 48184.3,
+   "score": -70,
+   "action": "ESPERAR"
   }
  ],
  "weights": {
   "rsi": 0.0,
-  "macd": 0.383,
-  "trend": 0.341,
+  "macd": 0.38,
+  "trend": 0.339,
   "bb": 0.0,
-  "fg": 0.087,
-  "news": 0.111
+  "fg": 0.088,
+  "news": 0.11
  },
  "oi": [
-  [
-   "2026-12-05T23:44:29+00:00",
-   3108490.380000007
-  ],
   [
    "2026-12-06T01:07:39+00:00",
    3096426.9400000083
@@ -2768,78 +2771,82 @@
   [
    "2026-12-09T05:31:40+00:00",
    3076697.890000009
+  ],
+  [
+   "2026-12-09T07:48:05+00:00",
+   3155063.1400000085
   ]
  ],
  "learn": {
-  "ptr": "2026-12-08T02:57:43+00:00",
+  "ptr": "2026-12-08T05:10:33+00:00",
   "s": {
    "rsi": [
-    273.2404554350943,
-    136.06808456786723
+    274.69324776467954,
+    137.79508446681606
    ],
    "macd": [
-    265.1979257320348,
-    109.53523495949518
+    266.6667950784964,
+    109.31627402481115
    ],
    "trend": [
-    273.2404554350943,
-    137.1723708672269
+    274.69324776467954,
+    136.8981632978633
    ],
    "bb": [
-    273.2404554350943,
-    136.06808456786723
+    274.69324776467954,
+    137.79508446681606
    ],
    "fg": [
-    273.2404554350943,
-    136.06808456786723
+    274.69324776467954,
+    137.79508446681606
    ],
    "news": [
-    268.86459542697935,
-    136.72896585749288
+    270.3261351007208,
+    136.45564465474376
    ],
    "rsi4h": [
-    228.27698824165952,
-    137.0328834945415
+    229.81966254216445,
+    138.7579547604359
    ],
    "macd4h": [
-    230.5898428796223,
-    84.2729519374324
+    232.12789378370593,
+    86.10349030650947
    ],
    "rsi1h": [
     254.0872164466254,
     124.23404571407293
    ],
    "macd1h": [
-    198.37196360616957,
-    128.46811527109585
+    199.97441805092083,
+    128.21130750866894
    ],
    "stoch": [
-    246.58689877235915,
-    140.88531209714685
+    248.0929715617132,
+    142.60268235826467
    ],
    "obv": [
-    220.51714302603602,
-    98.03085218954315
+    222.07532925712698,
+    97.83488851601626
    ],
    "ls": [
-    273.2404554350943,
-    137.1723708672269
+    274.69324776467954,
+    136.8981632978633
    ],
    "nasdaq": [
-    258.5515193632638,
-    104.77412550032003
+    260.03367487605664,
+    104.56468202344489
    ],
    "dxy": [
-    273.2404554350943,
-    137.1723708672269
+    274.69324776467954,
+    136.8981632978633
    ],
    "oi": [
-    220.51714302603602,
-    92.04154964677659
+    222.07532925712698,
+    91.85755858903268
    ],
    "cross": [
-    251.09609124017194,
-    121.74124412408852
+    252.59315015378283,
+    121.49788337708446
    ],
    "funding": [
     42.10921854653363,
@@ -2882,23 +2889,23 @@
   }
  ],
  "mult": {
-  "rsi": 0.9959585549013911,
-  "macd": 0.8260640399591466,
-  "trend": 1.0040414450986077,
-  "bb": 0.9959585549013911,
-  "fg": 0.9959585549013911,
-  "news": 1.0170841991326967,
-  "rsi4h": 1.401168589967118,
-  "macd4h": 0.461867546029362,
+  "rsi": 1.0032651737028533,
+  "macd": 0.8198716603815084,
+  "trend": 0.9967348262971455,
+  "bb": 1.0032651737028533,
+  "fg": 1.0032651737028533,
+  "news": 1.0095630938821492,
+  "rsi4h": 1.4150754243663255,
+  "macd4h": 0.48372500870989166,
   "rsi1h": 0.9557701084134635,
-  "macd1h": 1.590449031923589,
-  "stoch": 1.2853657318949048,
-  "obv": 0.7781992065436625,
-  "ls": 1.0080828901972154,
-  "nasdaq": 0.6209400085267001,
-  "dxy": 1.0080828901972154,
-  "oi": 0.6695581737318159,
-  "cross": 0.939357056859061,
+  "macd1h": 1.564554181645807,
+  "stoch": 1.2991813344908438,
+  "obv": 0.7621928350760554,
+  "ls": 0.993469652594291,
+  "nasdaq": 0.60847908753795,
+  "dxy": 0.993469652594291,
+  "oi": 0.6545297291024457,
+  "cross": 0.9240091554836634,
   "funding": 0.9664524141926008
  },
  "th_ts": "2026-12-04T23:55:14+00:00",
@@ -2911,16 +2918,16 @@
   "facts": {
    "a": "ESPERAR",
    "b": "bajista fuerte",
-   "m24": "se mantiene lateral",
+   "m24": "sube",
    "m7": "cae con fuerza",
    "z": "resistencia",
    "e": false,
    "f": "miedo extremo",
    "n": "negativas",
    "g": "hay una r\u00e1faga de noticias importantes y conviene esperar a que se calme",
-   "h": "anthropicbarsclaudefromcryptog"
+   "h": "secproposesnewrulesthatcouldle"
   },
-  "text": "BTC se mantiene lateral en 24 h y cae con fuerza 19,2 % en la semana. Cotiza por debajo de su media de corto plazo, cerca de la resistencia 48.144. Las se\u00f1ales apuntan claramente a la baja. Ojo: hay una r\u00e1faga de noticias importantes y conviene esperar a que se calme. Titular destacado (The Block): Anthropic bars Claude from cryptography-breaking work, Bitcoin developers outline post-quantum plan, and more. Novedad: hay un titular nuevo de alto impacto; el precio lleg\u00f3 cerca del resistencia.",
+  "text": "BTC sube 1,2 % en 24 h y cae con fuerza 18,1 % en la semana. Cotiza por debajo de su media de corto plazo, cerca de la resistencia 48.737. Las se\u00f1ales apuntan claramente a la baja. Ojo: hay una r\u00e1faga de noticias importantes y conviene esperar a que se calme. Titular destacado (Yahoo Finance): SEC Proposes New Rules That Could Let Brokerages Hold Bitcoin, Ethereum And Crypto Alongside Stocks - Yahoo Fi. Novedad: hay un titular nuevo de alto impacto; el precio ahora sube en 24 h.",
   "ai": false
  },
  "paper": {
@@ -3018,10 +3025,10 @@
    [
     "2026-12-09",
     10000.0,
-    7794.08
+    7889.18
    ]
   ],
-  "eur": 43822.9,
+  "eur": 44357.6,
   "last_sum": "2026-12-08"
  },
  "llm": {
