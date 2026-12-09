@@ -1832,7 +1832,8 @@
    "ts": "2026-12-02T04:19:22+00:00",
    "price": 59979.7,
    "score": 5,
-   "action": "ESPERAR"
+   "action": "ESPERAR",
+   "ret": -0.2066
   },
   {
    "ts": "2026-12-02T07:17:03+00:00",
@@ -2511,21 +2512,23 @@
    "price": 46975.7,
    "score": -69,
    "action": "ESPERAR"
+  },
+  {
+   "ts": "2026-12-09T05:31:40+00:00",
+   "price": 47587.1,
+   "score": -72,
+   "action": "ESPERAR"
   }
  ],
  "weights": {
   "rsi": 0.0,
-  "macd": 0.384,
-  "trend": 0.342,
+  "macd": 0.383,
+  "trend": 0.341,
   "bb": 0.0,
   "fg": 0.087,
-  "news": 0.112
+  "news": 0.111
  },
  "oi": [
-  [
-   "2026-12-05T22:46:32+00:00",
-   3126568.4300000076
-  ],
   [
    "2026-12-05T23:44:29+00:00",
    3108490.380000007
@@ -2761,78 +2764,82 @@
   [
    "2026-12-09T03:11:53+00:00",
    3076220.470000009
+  ],
+  [
+   "2026-12-09T05:31:40+00:00",
+   3076697.890000009
   ]
  ],
  "learn": {
-  "ptr": "2026-12-08T01:13:58+00:00",
+  "ptr": "2026-12-08T02:57:43+00:00",
   "s": {
    "rsi": [
-    272.5129684034978,
-    135.20328785572295
+    273.2404554350943,
+    136.06808456786723
    ],
    "macd": [
-    264.4623881201549,
-    109.64487983933452
+    265.1979257320348,
+    109.53523495949518
    ],
    "trend": [
-    272.5129684034978,
-    137.3096805477747
+    273.2404554350943,
+    137.1723708672269
    ],
    "bb": [
-    272.5129684034978,
-    135.20328785572295
+    273.2404554350943,
+    136.06808456786723
    ],
    "fg": [
-    272.5129684034978,
-    135.20328785572295
+    273.2404554350943,
+    136.06808456786723
    ],
    "news": [
-    268.1327281551345,
-    136.86583168918207
+    268.86459542697935,
+    136.72896585749288
    ],
    "rsi4h": [
-    227.50449273439392,
-    136.16905254708857
+    228.27698824165952,
+    137.0328834945415
    ],
    "macd4h": [
-    229.81966254216445,
-    83.35630824567808
+    230.5898428796223,
+    84.2729519374324
    ],
    "rsi1h": [
     254.0872164466254,
     124.23404571407293
    ],
    "macd1h": [
-    197.56953313930887,
-    128.59671198307893
+    198.37196360616957,
+    128.46811527109585
    ],
    "stoch": [
-    245.83273150386302,
-    140.02533743458144
+    246.58689877235915,
+    140.88531209714685
    ],
    "obv": [
-    219.73687990594198,
-    98.12898117071387
+    220.51714302603602,
+    98.03085218954315
    ],
    "ls": [
-    272.5129684034978,
-    137.3096805477747
+    273.2404554350943,
+    137.1723708672269
    ],
    "nasdaq": [
-    257.8093286919558,
-    104.87900450482485
+    258.5515193632638,
+    104.77412550032003
    ],
    "dxy": [
-    272.5129684034978,
-    137.3096805477747
+    273.2404554350943,
+    137.1723708672269
    ],
    "oi": [
-    219.73687990594198,
-    92.13368333010669
+    220.51714302603602,
+    92.04154964677659
    ],
    "cross": [
-    250.3464376778498,
-    121.86310723131984
+    251.09609124017194,
+    121.74124412408852
    ],
    "funding": [
     42.10921854653363,
@@ -2875,23 +2882,23 @@
   }
  ],
  "mult": {
-  "rsi": 0.992270486412474,
-  "macd": 0.8291907262783913,
-  "trend": 1.007729513587525,
-  "bb": 0.992270486412474,
-  "fg": 0.992270486412474,
-  "news": 1.020881207832228,
-  "rsi4h": 1.394133863651874,
-  "macd4h": 0.45081247311265016,
+  "rsi": 0.9959585549013911,
+  "macd": 0.8260640399591466,
+  "trend": 1.0040414450986077,
+  "bb": 0.9959585549013911,
+  "fg": 0.9959585549013911,
+  "news": 1.0170841991326967,
+  "rsi4h": 1.401168589967118,
+  "macd4h": 0.461867546029362,
   "rsi1h": 0.9557701084134635,
-  "macd1h": 1.6035737381107986,
-  "stoch": 1.278383949573958,
-  "obv": 0.7862997092289254,
-  "ls": 1.01545902717505,
-  "nasdaq": 0.6272336619772176,
-  "dxy": 1.01545902717505,
-  "oi": 0.6771637673119664,
-  "cross": 0.9471115045485159,
+  "macd1h": 1.590449031923589,
+  "stoch": 1.2853657318949048,
+  "obv": 0.7781992065436625,
+  "ls": 1.0080828901972154,
+  "nasdaq": 0.6209400085267001,
+  "dxy": 1.0080828901972154,
+  "oi": 0.6695581737318159,
+  "cross": 0.939357056859061,
   "funding": 0.9664524141926008
  },
  "th_ts": "2026-12-04T23:55:14+00:00",
@@ -2906,14 +2913,14 @@
    "b": "bajista fuerte",
    "m24": "se mantiene lateral",
    "m7": "cae con fuerza",
-   "z": "medio",
+   "z": "resistencia",
    "e": false,
    "f": "miedo extremo",
    "n": "negativas",
    "g": "hay una r\u00e1faga de noticias importantes y conviene esperar a que se calme",
-   "h": "laidentidaddigitaldechinanacer"
+   "h": "anthropicbarsclaudefromcryptog"
   },
-  "text": "BTC se mantiene lateral en 24 h y cae con fuerza 20,2 % en la semana. Cotiza por debajo de su media de corto plazo; soporte en 40.703 y resistencia en 48.144. Las se\u00f1ales apuntan claramente a la baja. Ojo: hay una r\u00e1faga de noticias importantes y conviene esperar a que se calme. Titular destacado (CriptoNoticias): La identidad digital de China nacer\u00e1 vulnerable a la computaci\u00f3n cu\u00e1ntica - CriptoNoticias. Novedad: hay un titular nuevo de alto impacto.",
+  "text": "BTC se mantiene lateral en 24 h y cae con fuerza 19,2 % en la semana. Cotiza por debajo de su media de corto plazo, cerca de la resistencia 48.144. Las se\u00f1ales apuntan claramente a la baja. Ojo: hay una r\u00e1faga de noticias importantes y conviene esperar a que se calme. Titular destacado (The Block): Anthropic bars Claude from cryptography-breaking work, Bitcoin developers outline post-quantum plan, and more. Novedad: hay un titular nuevo de alto impacto; el precio lleg\u00f3 cerca del resistencia.",
   "ai": false
  },
  "paper": {
@@ -3011,10 +3018,10 @@
    [
     "2026-12-09",
     10000.0,
-    7686.8
+    7794.08
    ]
   ],
-  "eur": 43219.7,
+  "eur": 43822.9,
   "last_sum": "2026-12-08"
  },
  "llm": {
