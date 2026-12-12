@@ -2175,13 +2175,15 @@
    "ts": "2026-12-05T17:48:15+00:00",
    "price": 44741.2,
    "score": -72,
-   "action": "ESPERAR"
+   "action": "ESPERAR",
+   "ret": 0.0659
   },
   {
    "ts": "2026-12-05T18:52:15+00:00",
    "price": 43536.8,
    "score": -73,
-   "action": "ESPERAR"
+   "action": "ESPERAR",
+   "ret": 0.0954
   },
   {
    "ts": "2026-12-05T19:56:15+00:00",
@@ -2830,6 +2832,12 @@
    "price": 47822.9,
    "score": -32,
    "action": "ESPERAR"
+  },
+  {
+   "ts": "2026-12-12T19:09:04+00:00",
+   "price": 47691.5,
+   "score": -33,
+   "action": "ESPERAR"
   }
  ],
  "weights": {
@@ -2841,10 +2849,6 @@
   "news": 0.108
  },
  "oi": [
-  [
-   "2026-12-08T09:06:37+00:00",
-   3380343.970000013
-  ],
   [
    "2026-12-08T10:15:51+00:00",
    3365335.130000012
@@ -3080,6 +3084,10 @@
   [
    "2026-12-12T17:12:32+00:00",
    3296458.1300000143
+  ],
+  [
+   "2026-12-12T19:09:03+00:00",
+   3301929.0600000108
   ]
  ],
  "learn": {
@@ -3234,9 +3242,9 @@
    "f": "miedo extremo",
    "n": "negativas",
    "g": "",
-   "h": "laventanabitcoinseenfrentaalre"
+   "h": "bitcoinetfssnapsixweekoutflows"
   },
-  "text": "BTC sube 2,6 % en 24 h y sube con fuerza 11,1 % en la semana. Cotiza por debajo de su media de corto plazo, cerca de la resistencia 48.144. Las se\u00f1ales se inclinan a la baja sin llegar a dar venta. Titular destacado (CriptoNoticias): La Ventana: Bitcoin se enfrenta al reloj cu\u00e1ntico - CriptoNoticias. Novedad: hay un titular nuevo de alto impacto; el precio ahora sube en 24 h.",
+  "text": "BTC sube 2,3 % en 24 h y sube con fuerza 10,8 % en la semana. Cotiza por debajo de su media de corto plazo, cerca de la resistencia 48.144. Las se\u00f1ales se inclinan a la baja sin llegar a dar venta. Titular destacado (The Block): Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses. Novedad: hay un titular nuevo de alto impacto.",
   "ai": false
  },
  "paper": {
@@ -3354,11 +3362,11 @@
    [
     "2026-12-12",
     10000.0,
-    7897.11
+    7873.88
    ]
   ],
-  "eur": 44402.2,
-  "last_sum": "2026-12-11"
+  "eur": 44271.6,
+  "last_sum": "2026-12-12"
  },
  "llm": {
   "day": "2026-12-12",
