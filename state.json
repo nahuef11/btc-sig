@@ -2357,7 +2357,8 @@
    "ts": "2026-12-06T21:49:37+00:00",
    "price": 46564.1,
    "score": -69,
-   "action": "ESPERAR"
+   "action": "ESPERAR",
+   "ret": 0.0269
   },
   {
    "ts": "2026-12-06T22:48:16+00:00",
@@ -2952,6 +2953,12 @@
    "price": 47965.3,
    "score": -12,
    "action": "ESPERAR"
+  },
+  {
+   "ts": "2026-12-13T22:05:54+00:00",
+   "price": 47815.4,
+   "score": -13,
+   "action": "ESPERAR"
   }
  ],
  "weights": {
@@ -2963,10 +2970,6 @@
   "news": 0.105
  },
  "oi": [
-  [
-   "2026-12-09T07:48:05+00:00",
-   3155063.1400000085
-  ],
   [
    "2026-12-09T09:55:26+00:00",
    3237871.38000001
@@ -3202,6 +3205,10 @@
   [
    "2026-12-13T20:56:55+00:00",
    3248703.5800000094
+  ],
+  [
+   "2026-12-13T22:05:54+00:00",
+   3231067.3700000094
   ]
  ],
  "learn": {
@@ -3356,9 +3363,9 @@
    "f": "miedo extremo",
    "n": "negativas",
    "g": "",
-   "h": "elbitcoinretrocedehastaunmnimo"
+   "h": "bitcoingains26inturbulentweeka"
   },
-  "text": "BTC se mantiene lateral en 24 h y sube con fuerza 3,3 % en la semana. Cotiza por debajo de su media de corto plazo, cerca de la resistencia 48.144. Las se\u00f1ales no tienen una direcci\u00f3n clara. Titular destacado (\u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629): El Bitcoin retrocede hasta un m\u00ednimo de 40.876 d\u00f3lares, mientras los inversores a largo plazo venden sus produ. Novedad: hay un titular nuevo de alto impacto.",
+  "text": "BTC se mantiene lateral en 24 h y sube con fuerza 3,1 % en la semana. Cotiza por debajo de su media de corto plazo, cerca de la resistencia 48.144. Las se\u00f1ales no tienen una direcci\u00f3n clara. Titular destacado (Bitcoin News): Bitcoin Gains 2.6% in Turbulent Week as Zcash Reverses Quantum Scare Rally - Bitcoin News. Novedad: hay un titular nuevo de alto impacto.",
   "ai": false
  },
  "paper": {
@@ -3481,10 +3488,10 @@
    [
     "2026-12-13",
     10000.0,
-    7917.21
+    7889.26
    ]
   ],
-  "eur": 44515.2,
+  "eur": 44358.1,
   "last_sum": "2026-12-13"
  },
  "llm": {
