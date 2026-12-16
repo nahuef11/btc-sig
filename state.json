@@ -2658,7 +2658,8 @@
    "ts": "2026-12-09T13:34:46+00:00",
    "price": 49619.3,
    "score": -65,
-   "action": "ESPERAR"
+   "action": "ESPERAR",
+   "ret": -0.1183
   },
   {
    "ts": "2026-12-09T15:40:05+00:00",
@@ -3223,6 +3224,12 @@
    "price": 44090.8,
    "score": -32,
    "action": "ESPERAR"
+  },
+  {
+   "ts": "2026-12-16T13:55:51+00:00",
+   "price": 43747.8,
+   "score": -36,
+   "action": "ESPERAR"
   }
  ],
  "weights": {
@@ -3234,10 +3241,6 @@
   "news": 0.115
  },
  "oi": [
-  [
-   "2026-12-12T09:23:44+00:00",
-   3236017.820000014
-  ],
   [
    "2026-12-12T11:04:13+00:00",
    3220602.9400000125
@@ -3473,6 +3476,10 @@
   [
    "2026-12-16T12:52:20+00:00",
    3148894.6300000125
+  ],
+  [
+   "2026-12-16T13:55:51+00:00",
+   3151957.660000012
   ]
  ],
  "learn": {
@@ -3619,7 +3626,7 @@
  "read": {
   "facts": {
    "a": "ESPERAR",
-   "b": "bajista leve",
+   "b": "bajista fuerte",
    "m24": "baja",
    "m7": "cae con fuerza",
    "z": "soporte",
@@ -3627,9 +3634,9 @@
    "f": "miedo extremo",
    "n": "negativas",
    "g": "",
-   "h": "losbancosdefiendensuvoluntaria"
+   "h": "drkomalsrikumarfedpretendingin"
   },
-  "text": "BTC baja 2,0 % en 24 h y cae con fuerza 12,6 % en la semana. Cotiza por debajo de su media de corto plazo, cerca del soporte 43.637. Las se\u00f1ales se inclinan a la baja sin llegar a dar venta. Titular destacado (CriptoNoticias): Los bancos defienden su voluntaria desnudez ante la amenaza cu\u00e1ntica - CriptoNoticias. Novedad: hay un titular nuevo de alto impacto; el precio ahora baja en 24 h.",
+  "text": "BTC baja 2,8 % en 24 h y cae con fuerza 13,3 % en la semana. Cotiza por debajo de su media de corto plazo, cerca del soporte 43.637. Las se\u00f1ales apuntan claramente a la baja. Titular destacado (Bitcoin Magazine): Dr. Komal Sri-Kumar: Fed \u201cPretending\u201d Inflation is Fixed, Sees Large Correction for AI Stocks - Bitcoin Magazi. Novedad: hay un titular nuevo de alto impacto; el sesgo pas\u00f3 a bajista fuerte.",
   "ai": false
  },
  "paper": {
@@ -3770,10 +3777,10 @@
    [
     "2026-12-16",
     10000.0,
-    7323.08
+    7267.34
    ]
   ],
-  "eur": 41174.7,
+  "eur": 40861.3,
   "last_sum": "2026-12-15"
  },
  "llm": {
