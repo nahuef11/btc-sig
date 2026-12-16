@@ -3276,6 +3276,12 @@
    "price": 43765.7,
    "score": -35,
    "action": "ESPERAR"
+  },
+  {
+   "ts": "2026-12-16T21:38:39+00:00",
+   "price": 43988.0,
+   "score": -33,
+   "action": "ESPERAR"
   }
  ],
  "weights": {
@@ -3287,10 +3293,6 @@
   "news": 0.116
  },
  "oi": [
-  [
-   "2026-12-12T22:12:31+00:00",
-   3291461.890000012
-  ],
   [
    "2026-12-13T00:03:21+00:00",
    3258304.8500000113
@@ -3526,6 +3528,10 @@
   [
    "2026-12-16T20:41:28+00:00",
    3218413.7300000116
+  ],
+  [
+   "2026-12-16T21:38:39+00:00",
+   3220786.630000012
   ]
  ],
  "learn": {
@@ -3672,8 +3678,8 @@
  "read": {
   "facts": {
    "a": "ESPERAR",
-   "b": "bajista fuerte",
-   "m24": "baja",
+   "b": "bajista leve",
+   "m24": "se mantiene lateral",
    "m7": "cae con fuerza",
    "z": "soporte",
    "e": false,
@@ -3682,7 +3688,7 @@
    "g": "",
    "h": "laamenazacunticapusoabitcoinen"
   },
-  "text": "BTC baja 1,1 % en 24 h y cae con fuerza 13,2 % en la semana. Cotiza por debajo de su media de corto plazo, cerca del soporte 43.637. Las se\u00f1ales apuntan claramente a la baja. Titular destacado (CriptoNoticias): La amenaza cu\u00e1ntica puso a Bitcoin en una encrucijada, y es para bien - CriptoNoticias. Novedad: hay un titular nuevo de alto impacto; el precio ahora baja en 24 h.",
+  "text": "BTC se mantiene lateral en 24 h y cae con fuerza 12,8 % en la semana. Cotiza por debajo de su media de corto plazo, cerca del soporte 43.637. Las se\u00f1ales se inclinan a la baja sin llegar a dar venta. Titular destacado (CriptoNoticias): La amenaza cu\u00e1ntica puso a Bitcoin en una encrucijada, y es para bien - CriptoNoticias. Novedad: el sesgo pas\u00f3 a bajista leve; el precio ahora se mantiene lateral en 24 h.",
   "ai": false
  },
  "paper": {
@@ -3823,10 +3829,10 @@
    [
     "2026-12-16",
     10000.0,
-    7298.63
+    7334.43
    ]
   ],
-  "eur": 41037.2,
+  "eur": 41238.5,
   "last_sum": "2026-12-16"
  },
  "llm": {
