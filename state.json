@@ -3289,6 +3289,12 @@
    "price": 44130.6,
    "score": -31,
    "action": "ESPERAR"
+  },
+  {
+   "ts": "2026-12-16T23:33:12+00:00",
+   "price": 43927.0,
+   "score": -33,
+   "action": "ESPERAR"
   }
  ],
  "weights": {
@@ -3300,10 +3306,6 @@
   "news": 0.116
  },
  "oi": [
-  [
-   "2026-12-13T01:44:06+00:00",
-   3253746.7100000116
-  ],
   [
    "2026-12-13T03:45:39+00:00",
    3334083.270000013
@@ -3539,6 +3541,10 @@
   [
    "2026-12-16T22:36:16+00:00",
    3201465.540000011
+  ],
+  [
+   "2026-12-16T23:33:12+00:00",
+   3208767.8500000117
   ]
  ],
  "learn": {
@@ -3693,9 +3699,9 @@
    "f": "miedo extremo",
    "n": "negativas",
    "g": "",
-   "h": "secclarifiescertainlendingpool"
+   "h": "secstaffsayssomecryptolendingp"
   },
-  "text": "BTC se mantiene lateral en 24 h y cae con fuerza 12,5 % en la semana. Cotiza por debajo de su media de corto plazo, cerca del soporte 43.637. Las se\u00f1ales se inclinan a la baja sin llegar a dar venta. Titular destacado (The Block): SEC clarifies certain lending pools fall outside securities registration requirements. Novedad: hay un titular nuevo de alto impacto.",
+  "text": "BTC se mantiene lateral en 24 h y cae con fuerza 12,9 % en la semana. Cotiza por debajo de su media de corto plazo, cerca del soporte 43.637. Las se\u00f1ales se inclinan a la baja sin llegar a dar venta. Titular destacado (Traders Union): SEC staff says some crypto lending pools fall outside securities registration rules - Traders Union. Novedad: hay un titular nuevo de alto impacto.",
   "ai": false
  },
  "paper": {
@@ -3836,10 +3842,10 @@
    [
     "2026-12-16",
     10000.0,
-    7359.99
+    7325.4
    ]
   ],
-  "eur": 41382.2,
+  "eur": 41187.7,
   "last_sum": "2026-12-16"
  },
  "llm": {
