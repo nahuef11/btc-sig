@@ -3178,6 +3178,12 @@
    "price": 44911.9,
    "score": -26,
    "action": "ESPERAR"
+  },
+  {
+   "ts": "2026-12-16T06:54:01+00:00",
+   "price": 44311.1,
+   "score": -30,
+   "action": "ESPERAR"
   }
  ],
  "weights": {
@@ -3189,10 +3195,6 @@
   "news": 0.114
  },
  "oi": [
-  [
-   "2026-12-11T19:19:54+00:00",
-   3083886.9500000086
-  ],
   [
    "2026-12-11T21:08:33+00:00",
    3137892.750000012
@@ -3428,6 +3430,10 @@
   [
    "2026-12-16T05:42:35+00:00",
    3088666.4500000095
+  ],
+  [
+   "2026-12-16T06:54:01+00:00",
+   3106102.1600000113
   ]
  ],
  "learn": {
@@ -3575,16 +3581,16 @@
   "facts": {
    "a": "ESPERAR",
    "b": "bajista leve",
-   "m24": "sube",
+   "m24": "se mantiene lateral",
    "m7": "cae con fuerza",
    "z": "medio",
    "e": false,
    "f": "miedo extremo",
    "n": "negativas",
    "g": "",
-   "h": "cryptoinsurerscouldscrutinizep"
+   "h": "migracinrcordmonedasantiguasde"
   },
-  "text": "BTC sube 1,8 % en 24 h y cae con fuerza 11,0 % en la semana. Cotiza por debajo de su media de corto plazo; soporte en 43.637 y resistencia en 46.122. Las se\u00f1ales se inclinan a la baja sin llegar a dar venta. Titular destacado (Cointelegraph): Crypto insurers could scrutinize post-quantum plans at next renewals. Novedad: hay un titular nuevo de alto impacto; el precio ahora sube en 24 h.",
+  "text": "BTC se mantiene lateral en 24 h y cae con fuerza 12,1 % en la semana. Cotiza por debajo de su media de corto plazo; soporte en 43.637 y resistencia en 46.122. Las se\u00f1ales se inclinan a la baja sin llegar a dar venta. Titular destacado (Cripto247): Migraci\u00f3n r\u00e9cord: monedas antiguas de Bitcoin se mueven ante el temor a la computaci\u00f3n cu\u00e1ntica - Cripto247. Novedad: hay un titular nuevo de alto impacto; el precio ahora se mantiene lateral en 24 h.",
   "ai": false
  },
  "paper": {
@@ -3725,10 +3731,10 @@
    [
     "2026-12-16",
     10000.0,
-    7438.08
+    7341.24
    ]
   ],
-  "eur": 41821.3,
+  "eur": 41276.8,
   "last_sum": "2026-12-15"
  },
  "llm": {
