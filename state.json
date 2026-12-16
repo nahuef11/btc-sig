@@ -2679,7 +2679,8 @@
    "ts": "2026-12-09T19:00:15+00:00",
    "price": 50632.2,
    "score": -62,
-   "action": "ESPERAR"
+   "action": "ESPERAR",
+   "ret": -0.1411
   },
   {
    "ts": "2026-12-09T20:19:58+00:00",
@@ -3262,6 +3263,12 @@
    "price": 42925.5,
    "score": -44,
    "action": "ESPERAR"
+  },
+  {
+   "ts": "2026-12-16T19:39:17+00:00",
+   "price": 43490.1,
+   "score": -39,
+   "action": "ESPERAR"
   }
  ],
  "weights": {
@@ -3273,10 +3280,6 @@
   "news": 0.116
  },
  "oi": [
-  [
-   "2026-12-12T19:09:03+00:00",
-   3301929.0600000108
-  ],
   [
    "2026-12-12T21:01:56+00:00",
    3303007.8900000146
@@ -3512,6 +3515,10 @@
   [
    "2026-12-16T18:43:48+00:00",
    3292495.520000012
+  ],
+  [
+   "2026-12-16T19:39:17+00:00",
+   3268552.910000014
   ]
  ],
  "learn": {
@@ -3665,10 +3672,10 @@
    "e": false,
    "f": "miedo extremo",
    "n": "negativas",
-   "g": "hay una r\u00e1faga de noticias importantes y conviene esperar a que se calme",
-   "h": "usjusticedepartmenthitbyaipowe"
+   "g": "",
+   "h": "drkomalsrikumarfedpretendingin"
   },
-  "text": "BTC cae con fuerza 5,5 % en 24 h y cae con fuerza 14,9 % en la semana. Cotiza por debajo de su media de corto plazo; soporte en 40.703 y resistencia en 46.122. Las se\u00f1ales apuntan claramente a la baja. Ojo: hay una r\u00e1faga de noticias importantes y conviene esperar a que se calme. Titular destacado (Decrypt): US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw. Novedad: hay un titular nuevo de alto impacto.",
+  "text": "BTC cae con fuerza 4,2 % en 24 h y cae con fuerza 13,8 % en la semana. Cotiza por debajo de su media de corto plazo; soporte en 40.703 y resistencia en 46.122. Las se\u00f1ales apuntan claramente a la baja. Titular destacado (Bitcoin Magazine): Dr. Komal Sri-Kumar: Fed \u201cPretending\u201d Inflation is Fixed, Sees Large Correction for AI Stocks - Bitcoin Magazi. Novedad: hay un titular nuevo de alto impacto.",
   "ai": false
  },
  "paper": {
@@ -3809,11 +3816,11 @@
    [
     "2026-12-16",
     10000.0,
-    7158.73
+    7257.69
    ]
   ],
-  "eur": 40250.6,
-  "last_sum": "2026-12-15"
+  "eur": 40807.0,
+  "last_sum": "2026-12-16"
  },
  "llm": {
   "day": "2026-12-16",
