@@ -3197,6 +3197,12 @@
    "price": 44278.0,
    "score": -31,
    "action": "ESPERAR"
+  },
+  {
+   "ts": "2026-12-16T09:52:00+00:00",
+   "price": 43816.3,
+   "score": -33,
+   "action": "ESPERAR"
   }
  ],
  "weights": {
@@ -3208,10 +3214,6 @@
   "news": 0.114
  },
  "oi": [
-  [
-   "2026-12-12T01:32:04+00:00",
-   3170321.4200000116
-  ],
   [
    "2026-12-12T03:27:51+00:00",
    3178612.400000014
@@ -3447,6 +3449,10 @@
   [
    "2026-12-16T08:55:58+00:00",
    3136761.5000000093
+  ],
+  [
+   "2026-12-16T09:51:59+00:00",
+   3112567.4400000116
   ]
  ],
  "learn": {
@@ -3594,16 +3600,16 @@
   "facts": {
    "a": "ESPERAR",
    "b": "bajista leve",
-   "m24": "baja",
+   "m24": "cae con fuerza",
    "m7": "cae con fuerza",
    "z": "soporte",
    "e": false,
    "f": "miedo extremo",
    "n": "negativas",
    "g": "",
-   "h": "zcashupdateszebraclearskeyhurd"
+   "h": "geminipreparasucustodiadebitco"
   },
-  "text": "BTC baja 2,3 % en 24 h y cae con fuerza 12,2 % en la semana. Cotiza por debajo de su media de corto plazo, cerca del soporte 43.637. Las se\u00f1ales se inclinan a la baja sin llegar a dar venta. Titular destacado (Cointelegraph): Zcash updates Zebra, clears key hurdle for quantum-resistant payments. Novedad: hay un titular nuevo de alto impacto; el precio ahora baja en 24 h.",
+  "text": "BTC cae con fuerza 3,3 % en 24 h y cae con fuerza 13,1 % en la semana. Cotiza por debajo de su media de corto plazo, cerca del soporte 43.637. Las se\u00f1ales se inclinan a la baja sin llegar a dar venta. Titular destacado (Cryptonews.net): Gemini prepara su custodia de Bitcoin para una posible amenaza cu\u00e1ntica - Cryptonews.net. Novedad: hay un titular nuevo de alto impacto; el precio ahora cae con fuerza en 24 h.",
   "ai": false
  },
  "paper": {
@@ -3744,10 +3750,10 @@
    [
     "2026-12-16",
     10000.0,
-    7344.89
+    7271.95
    ]
   ],
-  "eur": 41297.3,
+  "eur": 40887.2,
   "last_sum": "2026-12-15"
  },
  "llm": {
