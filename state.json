@@ -2665,7 +2665,8 @@
    "ts": "2026-12-09T15:40:05+00:00",
    "price": 50698.4,
    "score": -63,
-   "action": "ESPERAR"
+   "action": "ESPERAR",
+   "ret": -0.1571
   },
   {
    "ts": "2026-12-09T17:29:59+00:00",
@@ -3236,6 +3237,12 @@
    "price": 43298.5,
    "score": -40,
    "action": "ESPERAR"
+  },
+  {
+   "ts": "2026-12-16T15:41:08+00:00",
+   "price": 42735.7,
+   "score": -45,
+   "action": "ESPERAR"
   }
  ],
  "weights": {
@@ -3247,10 +3254,6 @@
   "news": 0.115
  },
  "oi": [
-  [
-   "2026-12-12T12:09:55+00:00",
-   3210047.750000014
-  ],
   [
    "2026-12-12T14:28:37+00:00",
    3219736.100000013
@@ -3486,6 +3489,10 @@
   [
    "2026-12-16T14:51:01+00:00",
    3185116.60000001
+  ],
+  [
+   "2026-12-16T15:41:07+00:00",
+   3212088.150000011
   ]
  ],
  "learn": {
@@ -3640,9 +3647,9 @@
    "f": "miedo extremo",
    "n": "negativas",
    "g": "hay una r\u00e1faga de noticias importantes y conviene esperar a que se calme",
-   "h": "blockchaingrouptalkstosecabout"
+   "h": "bitcoinstallsbelow44000asetfou"
   },
-  "text": "BTC cae con fuerza 3,8 % en 24 h y cae con fuerza 14,1 % en la semana. Cotiza por debajo de su media de corto plazo; soporte en 40.703 y resistencia en 46.122. Las se\u00f1ales apuntan claramente a la baja. Ojo: hay una r\u00e1faga de noticias importantes y conviene esperar a que se calme. Titular destacado (Crowdfund Insider): Blockchain Group Talks To SEC About DeFi Lending, Vaults - Crowdfund Insider. Novedad: hay un titular nuevo de alto impacto; el precio ahora cae con fuerza en 24 h.",
+  "text": "BTC cae con fuerza 5,1 % en 24 h y cae con fuerza 15,3 % en la semana. Cotiza por debajo de su media de corto plazo; soporte en 40.703 y resistencia en 46.122. Las se\u00f1ales apuntan claramente a la baja. Ojo: hay una r\u00e1faga de noticias importantes y conviene esperar a que se calme. Titular destacado (The Block): Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand. Novedad: hay un titular nuevo de alto impacto.",
   "ai": false
  },
  "paper": {
@@ -3783,10 +3790,10 @@
    [
     "2026-12-16",
     10000.0,
-    7196.51
+    7106.21
    ]
   ],
-  "eur": 40463.0,
+  "eur": 39955.3,
   "last_sum": "2026-12-15"
  },
  "llm": {
