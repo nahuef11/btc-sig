@@ -3354,6 +3354,12 @@
    "price": 45087.6,
    "score": -20,
    "action": "ESPERAR"
+  },
+  {
+   "ts": "2026-12-17T09:47:58+00:00",
+   "price": 45020.6,
+   "score": -20,
+   "action": "ESPERAR"
   }
  ],
  "weights": {
@@ -3365,10 +3371,6 @@
   "news": 0.114
  },
  "oi": [
-  [
-   "2026-12-13T19:13:19+00:00",
-   3241838.4500000086
-  ],
   [
    "2026-12-13T20:56:55+00:00",
    3248703.5800000094
@@ -3604,6 +3606,10 @@
   [
    "2026-12-17T08:51:49+00:00",
    3194261.4100000095
+  ],
+  [
+   "2026-12-17T09:47:58+00:00",
+   3222091.740000009
   ]
  ],
  "learn": {
@@ -3758,9 +3764,9 @@
    "f": "miedo extremo",
    "n": "negativas",
    "g": "",
-   "h": "bitcoinetfsalidasbtccaea43000d"
+   "h": "zcashactivatesquantumresistant"
   },
-  "text": "BTC sube 2,7 % en 24 h y cae con fuerza 3,8 % en la semana. Cotiza por debajo de su media de corto plazo; soporte en 43.637 y resistencia en 46.122. Las se\u00f1ales se inclinan a la baja sin llegar a dar venta. Titular destacado (Merca2.es): Bitcoin ETF salidas: BTC cae a 43.000 d\u00f3lares por cuarta jornada consecutiva - Merca2.es. Novedad: hay un titular nuevo de alto impacto.",
+  "text": "BTC sube 2,5 % en 24 h y cae con fuerza 3,9 % en la semana. Cotiza por debajo de su media de corto plazo; soporte en 43.637 y resistencia en 46.122. Las se\u00f1ales se inclinan a la baja sin llegar a dar venta. Titular destacado (Cointelegraph): Zcash activates quantum-resistant payments in latest network upgrade. Novedad: hay un titular nuevo de alto impacto.",
   "ai": false
  },
  "paper": {
@@ -3906,10 +3912,10 @@
    [
     "2026-12-17",
     10000.0,
-    7497.95
+    7482.39
    ]
   ],
-  "eur": 42157.9,
+  "eur": 42070.4,
   "last_sum": "2026-12-16"
  },
  "llm": {
