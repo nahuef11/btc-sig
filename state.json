@@ -3393,6 +3393,12 @@
    "price": 45262.3,
    "score": -15,
    "action": "ESPERAR"
+  },
+  {
+   "ts": "2026-12-17T15:39:48+00:00",
+   "price": 45283.0,
+   "score": -16,
+   "action": "ESPERAR"
   }
  ],
  "weights": {
@@ -3404,10 +3410,6 @@
   "news": 0.112
  },
  "oi": [
-  [
-   "2026-12-14T05:49:44+00:00",
-   3217023.880000011
-  ],
   [
    "2026-12-14T08:19:11+00:00",
    3244508.970000013
@@ -3643,6 +3645,10 @@
   [
    "2026-12-17T14:48:45+00:00",
    3198443.7600000105
+  ],
+  [
+   "2026-12-17T15:39:48+00:00",
+   3130255.2400000105
   ]
  ],
  "learn": {
@@ -3797,9 +3803,9 @@
    "f": "miedo extremo",
    "n": "negativas",
    "g": "",
-   "h": "avalancheunveilsquilltobringpo"
+   "h": "kucoinglobaltochallengeeutrans"
   },
-  "text": "BTC sube con fuerza 5,8 % en 24 h y cae con fuerza 3,4 % en la semana. Cotiza por debajo de su media de corto plazo; soporte en 43.637 y resistencia en 46.122. Las se\u00f1ales se inclinan a la baja sin llegar a dar venta. Titular destacado (The Block): Avalanche unveils Quill to bring post-quantum security to multisig wallets. Novedad: hay un titular nuevo de alto impacto.",
+  "text": "BTC sube con fuerza 5,8 % en 24 h y cae con fuerza 3,4 % en la semana. Cotiza por debajo de su media de corto plazo; soporte en 43.637 y resistencia en 46.122. Las se\u00f1ales se inclinan a la baja sin llegar a dar venta. Titular destacado (The Block): KuCoin Global to challenge EU transaction ban over Russia sanctions, urges affected users to withdraw funds. Novedad: hay un titular nuevo de alto impacto.",
   "ai": false
  },
  "paper": {
@@ -3945,10 +3951,10 @@
    [
     "2026-12-17",
     10000.0,
-    7533.25
+    7523.35
    ]
   ],
-  "eur": 42356.4,
+  "eur": 42300.7,
   "last_sum": "2026-12-16"
  },
  "llm": {
