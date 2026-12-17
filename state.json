@@ -2714,7 +2714,8 @@
    "ts": "2026-12-10T03:44:23+00:00",
    "price": 48980.2,
    "score": -53,
-   "action": "ESPERAR"
+   "action": "ESPERAR",
+   "ret": -0.0812
   },
   {
    "ts": "2026-12-10T05:45:36+00:00",
@@ -3321,6 +3322,12 @@
    "price": 45036.3,
    "score": -22,
    "action": "ESPERAR"
+  },
+  {
+   "ts": "2026-12-17T04:45:29+00:00",
+   "price": 45001.5,
+   "score": -21,
+   "action": "ESPERAR"
   }
  ],
  "weights": {
@@ -3332,10 +3339,6 @@
   "news": 0.116
  },
  "oi": [
-  [
-   "2026-12-13T11:20:30+00:00",
-   3222991.53000001
-  ],
   [
    "2026-12-13T13:19:11+00:00",
    3265230.160000011
@@ -3571,6 +3574,10 @@
   [
    "2026-12-17T03:40:38+00:00",
    3158689.21000001
+  ],
+  [
+   "2026-12-17T04:45:29+00:00",
+   3172757.3500000085
   ]
  ],
  "learn": {
@@ -3718,16 +3725,16 @@
   "facts": {
    "a": "ESPERAR",
    "b": "bajista leve",
-   "m24": "se mantiene lateral",
+   "m24": "sube",
    "m7": "cae con fuerza",
    "z": "medio",
    "e": false,
    "f": "miedo extremo",
    "n": "negativas",
    "g": "",
-   "h": "laamenazacunticapusoabitcoinen"
+   "h": "btcholdersarereducingtheirquan"
   },
-  "text": "BTC se mantiene lateral en 24 h y cae con fuerza 4,4 % en la semana. Cotiza por debajo de su media de corto plazo; soporte en 43.637 y resistencia en 46.122. Las se\u00f1ales se inclinan a la baja sin llegar a dar venta. Titular destacado (CriptoNoticias): La amenaza cu\u00e1ntica puso a Bitcoin en una encrucijada, y es para bien - CriptoNoticias. Novedad: hay un titular nuevo de alto impacto.",
+  "text": "BTC sube 1,1 % en 24 h y cae con fuerza 4,0 % en la semana. Cotiza por debajo de su media de corto plazo; soporte en 43.637 y resistencia en 46.122. Las se\u00f1ales se inclinan a la baja sin llegar a dar venta. Titular destacado (The Block): BTC holders are reducing their quantum exposure, AI research claims impractical way to break Bitcoin\u2019s cryptog. Novedad: hay un titular nuevo de alto impacto; el precio ahora sube en 24 h.",
   "ai": false
  },
  "paper": {
@@ -3873,10 +3880,10 @@
    [
     "2026-12-17",
     10000.0,
-    7505.44
+    7497.22
    ]
   ],
-  "eur": 42200.0,
+  "eur": 42153.8,
   "last_sum": "2026-12-16"
  },
  "llm": {
