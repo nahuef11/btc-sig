@@ -3510,6 +3510,12 @@
    "price": 44705.5,
    "score": -14,
    "action": "ESPERAR"
+  },
+  {
+   "ts": "2026-12-18T09:46:36+00:00",
+   "price": 44494.0,
+   "score": -14,
+   "action": "ESPERAR"
   }
  ],
  "weights": {
@@ -3521,10 +3527,6 @@
   "news": 0.11
  },
  "oi": [
-  [
-   "2026-12-15T17:27:47+00:00",
-   3086788.9000000074
-  ],
   [
    "2026-12-15T19:23:33+00:00",
    3029299.6100000083
@@ -3760,6 +3762,10 @@
   [
    "2026-12-18T08:50:23+00:00",
    3181751.4100000113
+  ],
+  [
+   "2026-12-18T09:46:36+00:00",
+   3193645.72000001
   ]
  ],
  "learn": {
@@ -3914,9 +3920,9 @@
    "f": "miedo extremo",
    "n": "negativas",
    "g": "",
-   "h": "bitcoinslipswhileetherandaltco"
+   "h": "bitcointrappedbyfedtighteningf"
   },
-  "text": "BTC baja 2,2 % en 24 h y cae con fuerza 4,7 % en la semana. Cotiza por debajo de su media de corto plazo; soporte en 43.637 y resistencia en 46.122. Las se\u00f1ales no tienen una direcci\u00f3n clara. Titular destacado (BigGo Finance): Bitcoin Slips While Ether and Altcoins Advance as ETF Outflows Top $1 Billion - BigGo Finance. Novedad: el precio ahora baja en 24 h.",
+  "text": "BTC baja 2,7 % en 24 h y cae con fuerza 5,2 % en la semana. Cotiza por debajo de su media de corto plazo; soporte en 43.637 y resistencia en 46.122. Las se\u00f1ales no tienen una direcci\u00f3n clara. Titular destacado (bloomingbit): Bitcoin Trapped by Fed Tightening, Flow Woes; Can It Build a Floor in the $40,000s? [Kang Min-seung\u2019s Trade No. Novedad: hay un titular nuevo de alto impacto.",
   "ai": false
  },
  "paper": {
@@ -4067,10 +4073,10 @@
    [
     "2026-12-18",
     10000.0,
-    7421.83
+    7383.23
    ]
   ],
-  "eur": 41729.9,
+  "eur": 41512.9,
   "last_sum": "2026-12-17"
  },
  "llm": {
