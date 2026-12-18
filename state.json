@@ -2861,7 +2861,8 @@
    "ts": "2026-12-11T21:08:33+00:00",
    "price": 46670.0,
    "score": -62,
-   "action": "ESPERAR"
+   "action": "ESPERAR",
+   "ret": -0.0238
   },
   {
    "ts": "2026-12-11T23:09:18+00:00",
@@ -3588,6 +3589,12 @@
    "price": 45621.7,
    "score": -13,
    "action": "ESPERAR"
+  },
+  {
+   "ts": "2026-12-18T21:36:13+00:00",
+   "price": 45561.0,
+   "score": -12,
+   "action": "ESPERAR"
   }
  ],
  "weights": {
@@ -3599,10 +3606,6 @@
   "news": 0.113
  },
  "oi": [
-  [
-   "2026-12-16T09:51:59+00:00",
-   3112567.4400000116
-  ],
   [
    "2026-12-16T10:50:26+00:00",
    3139441.7000000123
@@ -3838,6 +3841,10 @@
   [
    "2026-12-18T20:36:10+00:00",
    3111114.0600000103
+  ],
+  [
+   "2026-12-18T21:36:13+00:00",
+   3111074.6700000106
   ]
  ],
  "learn": {
@@ -3992,9 +3999,9 @@
    "f": "miedo extremo",
    "n": "negativas",
    "g": "",
-   "h": "inversoresdebitcoinacumulanmsd"
+   "h": "bittensorupgradestoquantumresi"
   },
-  "text": "BTC sube 1,9 % en 24 h y baja 2,8 % en la semana. Cotiza por debajo de su media de corto plazo, cerca de la resistencia 46.122. Las se\u00f1ales no tienen una direcci\u00f3n clara. Titular destacado (Bloomberg L\u00ednea): Inversores de bitcoin acumulan m\u00e1s de US$400.000 millones en p\u00e9rdidas contables tras desplome - Bloomberg L\u00edne. Novedad: hay un titular nuevo de alto impacto; el precio ahora sube en 24 h.",
+  "text": "BTC sube 1,8 % en 24 h y baja 2,9 % en la semana. Cotiza por debajo de su media de corto plazo, cerca de la resistencia 46.122. Las se\u00f1ales no tienen una direcci\u00f3n clara. Titular destacado (Cointelegraph): Bittensor upgrades to quantum-resistant signatures with emergency \u2018kill switch\u2019. Novedad: hay un titular nuevo de alto impacto.",
   "ai": false
  },
  "paper": {
@@ -4145,10 +4152,10 @@
    [
     "2026-12-18",
     10000.0,
-    7595.91
+    7597.99
    ]
   ],
-  "eur": 42708.7,
+  "eur": 42720.4,
   "last_sum": "2026-12-18"
  },
  "llm": {
