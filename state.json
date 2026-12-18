@@ -3452,6 +3452,12 @@
    "price": 45051.4,
    "score": -12,
    "action": "ESPERAR"
+  },
+  {
+   "ts": "2026-12-18T00:55:26+00:00",
+   "price": 45146.7,
+   "score": -12,
+   "action": "ESPERAR"
   }
  ],
  "weights": {
@@ -3463,10 +3469,6 @@
   "news": 0.109
  },
  "oi": [
-  [
-   "2026-12-14T23:25:57+00:00",
-   3108533.72000001
-  ],
   [
    "2026-12-15T01:35:54+00:00",
    3152762.41000001
@@ -3702,6 +3704,10 @@
   [
    "2026-12-17T23:31:42+00:00",
    3029485.5400000103
+  ],
+  [
+   "2026-12-18T00:55:26+00:00",
+   3047500.060000008
   ]
  ],
  "learn": {
@@ -3849,7 +3855,7 @@
   "facts": {
    "a": "ESPERAR",
    "b": "neutral",
-   "m24": "sube",
+   "m24": "se mantiene lateral",
    "m7": "cae con fuerza",
    "z": "medio",
    "e": false,
@@ -3858,7 +3864,7 @@
    "g": "",
    "h": "secstaffclarifiessecuritiesrul"
   },
-  "text": "BTC sube 2,4 % en 24 h y cae con fuerza 3,9 % en la semana. Cotiza por debajo de su media de corto plazo; soporte en 43.637 y resistencia en 46.122. Las se\u00f1ales no tienen una direcci\u00f3n clara. Titular destacado (Bitcoin News): SEC Staff Clarifies Securities Rules for Onchain Lending Pools, but Legal Risks Remain - Bitcoin News. Novedad: hay un titular nuevo de alto impacto; el precio ahora sube en 24 h.",
+  "text": "BTC se mantiene lateral en 24 h y cae con fuerza 3,8 % en la semana. Cotiza por debajo de su media de corto plazo; soporte en 43.637 y resistencia en 46.122. Las se\u00f1ales no tienen una direcci\u00f3n clara. Titular destacado (Bitcoin News): SEC Staff Clarifies Securities Rules for Onchain Lending Pools, but Legal Risks Remain - Bitcoin News. Novedad: el precio ahora se mantiene lateral en 24 h.",
   "ai": false
  },
  "paper": {
@@ -4005,13 +4011,18 @@
     "2026-12-17",
     10000.0,
     7469.42
+   ],
+   [
+    "2026-12-18",
+    10000.0,
+    7487.17
    ]
   ],
-  "eur": 41997.5,
+  "eur": 42097.3,
   "last_sum": "2026-12-17"
  },
  "llm": {
-  "day": "2026-12-17",
+  "day": "2026-12-18",
   "n": 0
  },
  "caution": true
