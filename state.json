@@ -3543,6 +3543,12 @@
    "price": 43962.1,
    "score": -16,
    "action": "ESPERAR"
+  },
+  {
+   "ts": "2026-12-18T14:46:01+00:00",
+   "price": 45070.3,
+   "score": -13,
+   "action": "ESPERAR"
   }
  ],
  "weights": {
@@ -3554,10 +3560,6 @@
   "news": 0.112
  },
  "oi": [
-  [
-   "2026-12-16T02:43:49+00:00",
-   3054386.4900000086
-  ],
   [
    "2026-12-16T03:41:48+00:00",
    3067092.1000000085
@@ -3793,6 +3795,10 @@
   [
    "2026-12-18T13:52:43+00:00",
    3196436.3500000113
+  ],
+  [
+   "2026-12-18T14:46:01+00:00",
+   3143594.880000012
   ]
  ],
  "learn": {
@@ -3939,17 +3945,17 @@
  "read": {
   "facts": {
    "a": "ESPERAR",
-   "b": "bajista leve",
-   "m24": "cae con fuerza",
+   "b": "neutral",
+   "m24": "se mantiene lateral",
    "m7": "cae con fuerza",
-   "z": "soporte",
+   "z": "medio",
    "e": false,
    "f": "miedo extremo",
    "n": "negativas",
    "g": "",
-   "h": "northkoreanhackersposedascrypt"
+   "h": "bittensormovesvalidatorstopost"
   },
-  "text": "BTC cae con fuerza 3,3 % en 24 h y cae con fuerza 6,3 % en la semana. Cotiza por debajo de su media de corto plazo, cerca del soporte 43.637. Las se\u00f1ales se inclinan a la baja sin llegar a dar venta. Titular destacado (Decrypt): North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI. Novedad: hay un titular nuevo de alto impacto; el precio ahora cae con fuerza en 24 h.",
+  "text": "BTC se mantiene lateral en 24 h y cae con fuerza 4,0 % en la semana. Cotiza por debajo de su media de corto plazo; soporte en 43.637 y resistencia en 46.122. Las se\u00f1ales no tienen una direcci\u00f3n clara. Titular destacado (The Block): Bittensor moves validators to post-quantum signatures, can activate emergency switch in under five minutes. Novedad: hay un titular nuevo de alto impacto; el sesgo pas\u00f3 a neutral.",
   "ai": false
  },
  "paper": {
@@ -4100,10 +4106,10 @@
    [
     "2026-12-18",
     10000.0,
-    7311.58
+    7514.97
    ]
   ],
-  "eur": 41110.0,
+  "eur": 42253.6,
   "last_sum": "2026-12-17"
  },
  "llm": {
