@@ -2882,7 +2882,8 @@
    "ts": "2026-12-12T03:27:51+00:00",
    "price": 47360.8,
    "score": -37,
-   "action": "ESPERAR"
+   "action": "ESPERAR",
+   "ret": -0.0105
   },
   {
    "ts": "2026-12-12T05:25:57+00:00",
@@ -3627,6 +3628,12 @@
    "price": 46879.2,
    "score": -7,
    "action": "ESPERAR"
+  },
+  {
+   "ts": "2026-12-19T03:40:13+00:00",
+   "price": 46862.2,
+   "score": -8,
+   "action": "ESPERAR"
   }
  ],
  "weights": {
@@ -3638,10 +3645,6 @@
   "news": 0.113
  },
  "oi": [
-  [
-   "2026-12-16T15:41:07+00:00",
-   3212088.150000011
-  ],
   [
    "2026-12-16T16:40:17+00:00",
    3268834.030000012
@@ -3877,6 +3880,10 @@
   [
    "2026-12-19T02:43:32+00:00",
    3115563.6000000117
+  ],
+  [
+   "2026-12-19T03:40:13+00:00",
+   3135606.610000011
   ]
  ],
  "learn": {
@@ -4026,14 +4033,14 @@
    "b": "neutral",
    "m24": "sube con fuerza",
    "m7": "baja",
-   "z": "medio",
+   "z": "soporte",
    "e": true,
    "f": "miedo extremo",
    "n": "negativas",
    "g": "",
-   "h": "secvotestoend20yeartradethroug"
+   "h": "secnews20yearoldtradingrulessc"
   },
-  "text": "BTC sube con fuerza 5,1 % en 24 h y baja 1,3 % en la semana. Cotiza por encima de su media de corto plazo; soporte en 46.180 y resistencia en 48.144. Las se\u00f1ales no tienen una direcci\u00f3n clara. Titular destacado (BigGo Finance): SEC Votes to End 20-Year Trade-Through Rule, Reshaping US Equity Trading - BigGo Finance.",
+  "text": "BTC sube con fuerza 4,9 % en 24 h y baja 1,6 % en la semana. Cotiza por encima de su media de corto plazo, cerca del soporte 46.180. Las se\u00f1ales no tienen una direcci\u00f3n clara. Titular destacado (CryptoRank): SEC News: 20-Year-Old Trading Rules Scrapped, What\u2019s Next? - CryptoRank. Novedad: hay un titular nuevo de alto impacto; el precio lleg\u00f3 cerca del soporte.",
   "ai": false
  },
  "paper": {
@@ -4189,10 +4196,10 @@
    [
     "2026-12-19",
     10000.0,
-    7818.23
+    7809.25
    ]
   ],
-  "eur": 43958.7,
+  "eur": 43908.2,
   "last_sum": "2026-12-18"
  },
  "llm": {
