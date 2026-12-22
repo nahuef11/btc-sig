@@ -3183,25 +3183,29 @@
    "ts": "2026-12-15T09:59:46+00:00",
    "price": 44878.6,
    "score": -23,
-   "action": "ESPERAR"
+   "action": "ESPERAR",
+   "ret": 0.0128
   },
   {
    "ts": "2026-12-15T11:41:03+00:00",
    "price": 45339.5,
    "score": -20,
-   "action": "ESPERAR"
+   "action": "ESPERAR",
+   "ret": 0.0025
   },
   {
    "ts": "2026-12-15T13:38:21+00:00",
    "price": 45695.7,
    "score": -19,
-   "action": "ESPERAR"
+   "action": "ESPERAR",
+   "ret": -0.0053
   },
   {
    "ts": "2026-12-15T15:39:54+00:00",
    "price": 44881.3,
    "score": -21,
-   "action": "ESPERAR"
+   "action": "ESPERAR",
+   "ret": 0.0128
   },
   {
    "ts": "2026-12-15T17:27:47+00:00",
@@ -3784,6 +3788,12 @@
    "price": 45431.1,
    "score": -12,
    "action": "ESPERAR"
+  },
+  {
+   "ts": "2026-12-22T16:38:08+00:00",
+   "price": 45453.7,
+   "score": -12,
+   "action": "ESPERAR"
   }
  ],
  "weights": {
@@ -3795,10 +3805,6 @@
   "news": 0.112
  },
  "oi": [
-  [
-   "2026-12-17T10:43:10+00:00",
-   3177614.630000009
-  ],
   [
    "2026-12-17T11:38:30+00:00",
    3273364.8200000096
@@ -4034,6 +4040,10 @@
   [
    "2026-12-22T08:44:11+00:00",
    3152053.100000014
+  ],
+  [
+   "2026-12-22T16:38:07+00:00",
+   3180376.050000013
   ]
  ],
  "learn": {
@@ -4181,16 +4191,16 @@
   "facts": {
    "a": "ESPERAR",
    "b": "neutral",
-   "m24": "se mantiene lateral",
+   "m24": "sube",
    "m7": "sube",
    "z": "resistencia",
    "e": false,
    "f": "miedo extremo",
    "n": "negativas",
    "g": "",
-   "h": "breakingbspseclaunchjointvaspc"
+   "h": "secrulechangescouldopenthedoor"
   },
-  "text": "BTC se mantiene lateral en 24 h y sube 2,7 % en la semana. Cotiza por debajo de su media de corto plazo, cerca de la resistencia 46.122. Las se\u00f1ales no tienen una direcci\u00f3n clara. Titular destacado (BitPinas): [Breaking] BSP, SEC Launch Joint VASP-CASP Framework to Tighten Crypto Oversight - BitPinas. Novedad: hay un titular nuevo de alto impacto; el sesgo pas\u00f3 a neutral.",
+  "text": "BTC sube 1,5 % en 24 h y sube 2,7 % en la semana. Cotiza por debajo de su media de corto plazo, cerca de la resistencia 45.854. Las se\u00f1ales no tienen una direcci\u00f3n clara. Titular destacado (Yahoo Finance): SEC rule changes could open the door to blockchain-based markets - Yahoo Finance. Novedad: hay un titular nuevo de alto impacto; el precio ahora sube en 24 h.",
   "ai": false
  },
  "paper": {
@@ -4361,10 +4371,10 @@
    [
     "2026-12-22",
     10000.0,
-    7551.56
+    7559.68
    ]
   ],
-  "eur": 42459.3,
+  "eur": 42505.0,
   "last_sum": "2026-12-19"
  },
  "llm": {
