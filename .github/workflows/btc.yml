@@ -10,6 +10,7 @@ on:
         default: false
 permissions:
   contents: write
+  models: read
 jobs:
   run:
     runs-on: ubuntu-latest
@@ -29,6 +30,7 @@ jobs:
           SIM_CAPITAL: ${{ vars.SIM_CAPITAL }}
           SIM_HOUR: ${{ vars.SIM_HOUR }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           READ_MODEL: ${{ vars.READ_MODEL }}
           READ_MAX_DAY: ${{ vars.READ_MAX_DAY }}
           X_API_KEY: ${{ secrets.X_API_KEY }}
