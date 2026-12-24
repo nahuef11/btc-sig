@@ -716,6 +716,25 @@ ANALYST_SYSTEM = (
     "anterior, resume el estado actual con otras palabras. Responde solo con la lectura final.")
 
 
+def analyst_github(prompt, tok):
+    """Lectura escrita con GitHub Models (gratis con límites, usa el GITHUB_TOKEN del workflow con permiso models: read). Sin acceso a internet."""
+    body = {"model": os.getenv("READ_MODEL_GH") or "openai/gpt-4.1-mini", "max_tokens": 700, "temperature": .3,
+            "messages": [{"role": "system", "content": ANALYST_SYSTEM + " No tienes acceso a internet: usa solo los datos y titulares recibidos."},
+                         {"role": "user", "content": prompt}]}
+    req = urllib.request.Request("https://models.github.ai/inference/chat/completions", data=json.dumps(body).encode(),
+                                 headers={"Authorization": f"Bearer {tok}", "Content-Type": "application/json",
+                                          "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"})
+    r = json.loads(urllib.request.urlopen(req, timeout=90).read())
+    return r["choices"][0]["message"]["content"].replace("**", "").strip()[:700] or None
+
+
+def analyst_read(prompt, search=False):
+    if os.getenv("ANTHROPIC_API_KEY"): return analyst_claude(prompt, search)
+    tok = os.getenv("GITHUB_TOKEN")
+    if tok and os.getenv("READ_AI") != "0": return analyst_github(prompt, tok)
+    return None
+
+
 def moves(p, r4):
     m24 = (r4[-1][4] / r4[-7][4] - 1) * 100 if len(r4) > 7 else (p[-1] / p[-2] - 1) * 100
     m7 = (p[-1] / p[-8] - 1) * 100 if len(p) > 8 else 0.0
@@ -740,7 +759,7 @@ def analyst_prompt(sc, W, score, action, p, rd, r4, fg, items, why, prev_text):
     return "\n".join(lines)
 
 
-def analyst_read(prompt, search=False):
+def analyst_claude(prompt, search=False):
     """Lectura escrita por Claude (API de Anthropic). Requiere el secreto ANTHROPIC_API_KEY. Con search=True puede buscar en la web la causa de un movimiento fuerte."""
     key = os.getenv("ANTHROPIC_API_KEY")
     if not key: return None
@@ -1139,7 +1158,7 @@ def main():
         used, tday = st.setdefault("llm", {"day": "", "n": 0}), now().strftime("%Y-%m-%d")
         if used["day"] != tday: used["day"], used["n"] = tday, 0
         txt = None
-        if os.getenv("ANTHROPIC_API_KEY") and used["n"] < int(os.getenv("READ_MAX_DAY") or 12):
+        if (os.getenv("ANTHROPIC_API_KEY") or os.getenv("GITHUB_TOKEN")) and used["n"] < int(os.getenv("READ_MAX_DAY") or 12):
             try:
                 txt = analyst_read(analyst_prompt(sc, {**w, **xw}, score, action, p, rd, r4, fg, items, why, prevr.get("text")),
                                    search=rfacts["m24"] in ("cae con fuerza", "sube con fuerza") or bool(rfacts["h"]))
