@@ -3778,13 +3778,15 @@
    "ts": "2026-12-19T06:48:58+00:00",
    "price": 46979.1,
    "score": -7,
-   "action": "ESPERAR"
+   "action": "ESPERAR",
+   "ret": 0.0464
   },
   {
    "ts": "2026-12-19T07:47:00+00:00",
    "price": 47061.9,
    "score": -7,
-   "action": "ESPERAR"
+   "action": "ESPERAR",
+   "ret": 0.0445
   },
   {
    "ts": "2026-12-19T08:39:19+00:00",
@@ -3965,6 +3967,12 @@
    "price": 48958.8,
    "score": -6,
    "action": "ESPERAR"
+  },
+  {
+   "ts": "2026-12-26T08:21:15+00:00",
+   "price": 49157.6,
+   "score": -7,
+   "action": "ESPERAR"
   }
  ],
  "weights": {
@@ -3976,10 +3984,6 @@
   "news": 0.11
  },
  "oi": [
-  [
-   "2026-12-18T02:46:05+00:00",
-   3170694.3900000085
-  ],
   [
    "2026-12-18T03:45:20+00:00",
    3184647.6200000085
@@ -4215,6 +4219,10 @@
   [
    "2026-12-26T05:39:03+00:00",
    3445855.5500000184
+  ],
+  [
+   "2026-12-26T08:21:15+00:00",
+   3476717.5600000164
   ]
  ],
  "learn": {
@@ -4369,9 +4377,9 @@
    "f": "miedo extremo",
    "n": "negativas",
    "g": "",
-   "h": "elbitcoinrebotun4despusdeunain"
+   "h": "unestudioidentificcmobitcoinpo"
   },
-  "text": "BTC baja 1,7 % en 24 h y sube con fuerza 4,1 % en la semana. Cotiza por encima de su media de corto plazo, cerca de la resistencia 49.500. Las se\u00f1ales no tienen una direcci\u00f3n clara. Titular destacado (Cityenlinea): El Bitcoin rebot\u00f3 un 4% despu\u00e9s de una investigaci\u00f3n que minimiza la amenaza de la computaci\u00f3n cu\u00e1ntica - City. Novedad: hay un titular nuevo de alto impacto; el precio ahora baja en 24 h.",
+  "text": "BTC baja 2,3 % en 24 h y sube con fuerza 4,5 % en la semana. Cotiza por encima de su media de corto plazo, cerca de la resistencia 49.500. Las se\u00f1ales no tienen una direcci\u00f3n clara. Titular destacado (Cripto247): Un estudio identific\u00f3 c\u00f3mo Bitcoin podr\u00eda reducir un 27% su exposici\u00f3n a ataques cu\u00e1nticos - Cripto247. Novedad: hay un titular nuevo de alto impacto.",
   "ai": false
  },
  "paper": {
@@ -4562,10 +4570,10 @@
    [
     "2026-12-26",
     10000.0,
-    8142.07
+    8174.67
    ]
   ],
-  "eur": 45779.5,
+  "eur": 45962.8,
   "last_sum": "2026-12-25"
  },
  "llm": {
