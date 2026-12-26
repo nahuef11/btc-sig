@@ -3799,7 +3799,8 @@
    "ts": "2026-12-19T14:56:56+00:00",
    "price": 47285.0,
    "score": -6,
-   "action": "ESPERAR"
+   "action": "ESPERAR",
+   "ret": 0.0434
   },
   {
    "ts": "2026-12-19T19:04:08+00:00",
@@ -3980,6 +3981,12 @@
    "price": 49189.6,
    "score": -8,
    "action": "ESPERAR"
+  },
+  {
+   "ts": "2026-12-26T17:59:17+00:00",
+   "price": 49338.6,
+   "score": -7,
+   "action": "ESPERAR"
   }
  ],
  "weights": {
@@ -3991,10 +3998,6 @@
   "news": 0.11
  },
  "oi": [
-  [
-   "2026-12-18T04:47:07+00:00",
-   3193635.2300000074
-  ],
   [
    "2026-12-18T05:42:36+00:00",
    3188545.4400000093
@@ -4230,6 +4233,10 @@
   [
    "2026-12-26T12:50:01+00:00",
    3488011.980000019
+  ],
+  [
+   "2026-12-26T17:59:17+00:00",
+   3507447.6600000146
   ]
  ],
  "learn": {
@@ -4384,9 +4391,9 @@
    "f": "miedo extremo",
    "n": "negativas",
    "g": "",
-   "h": "secpakistanrevealsdetailson82c"
+   "h": "whatwouldanotherfedratehikemea"
   },
-  "text": "BTC se mantiene lateral en 24 h y sube con fuerza 4,6 % en la semana. Cotiza por encima de su media de corto plazo, cerca de la resistencia 49.500. Las se\u00f1ales no tienen una direcci\u00f3n clara. Titular destacado (Coinfomania): SEC Pakistan Reveals Details on 82 Companies Involved in Fraud - Coinfomania. Novedad: hay un titular nuevo de alto impacto; el precio ahora se mantiene lateral en 24 h.",
+  "text": "BTC se mantiene lateral en 24 h y sube con fuerza 4,9 % en la semana. Cotiza por encima de su media de corto plazo, cerca de la resistencia 49.500. Las se\u00f1ales no tienen una direcci\u00f3n clara. Titular destacado (Coinpaper): What Would Another Fed Rate Hike Mean for Crypto & Stocks? - Coinpaper. Novedad: hay un titular nuevo de alto impacto.",
   "ai": false
  },
  "paper": {
@@ -4577,10 +4584,10 @@
    [
     "2026-12-26",
     10000.0,
-    8177.53
+    8200.9
    ]
   ],
-  "eur": 45978.9,
+  "eur": 46110.3,
   "last_sum": "2026-12-25"
  },
  "llm": {
