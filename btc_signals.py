@@ -827,7 +827,21 @@ def halving_ctx(today):
             "Solo hay 4 ciclos y el efecto se ha ido debilitando.")
 
 
-def build_report(sc, W, score, p, rd, r4, items, fg, why, caution=False):
+def llm_text(st, prompt, search=False):
+    """Texto escrito por la IA (Claude de pago o GitHub Models gratis), con tope diario compartido. None si no hay IA o falla."""
+    if not (os.getenv("ANTHROPIC_API_KEY") or os.getenv("GITHUB_TOKEN")): return None
+    used, tday = st.setdefault("llm", {"day": "", "n": 0}), now().strftime("%Y-%m-%d")
+    if used["day"] != tday: used["day"], used["n"] = tday, 0
+    if used["n"] >= int(os.getenv("READ_MAX_DAY") or 12): return None
+    try:
+        t = analyst_read(prompt, search)
+        used["n"] += 1
+        return t
+    except Exception as e:
+        print("Analista falló:", e); return None
+
+
+def build_report(sc, W, score, p, rd, r4, items, fg, why, caution=False, narr=None):
     """Informe de mercado en lenguaje claro (no es una señal)."""
     rows, price = r4 or rd, p[-1]
     chg = (r4[-1][4] / r4[-7][4] - 1) * 100 if len(r4) > 7 else (p[-1] / p[-2] - 1) * 100
@@ -844,11 +858,13 @@ def build_report(sc, W, score, p, rd, r4, items, fg, why, caution=False):
     tone = "" if nw_ is None else "positivas" if nw_ > .2 else "negativas" if nw_ < -.2 else "mixtas"
     hl = next((i for i in sorted(items, key=lambda i: i["ts"], reverse=True) if i["impact"]), None)
     mood = (f"Ánimo del mercado: {fg_word(fg)}" if fg is not None else "") + (f"; noticias {tone}" if tone else "") + "."
-    t = [f"Precio: ${price:,.0f} ({chg:+.1f} % en 24 h)", "",
-         f"Sesgo {bias}. La tendencia de fondo es {trend}{mom_t}.", mood]
-    if ctx: t.append("Contexto: " + "; ".join(ctx) + ".")
+    if narr:
+        narr = narr[:520]
+        narr = narr[:narr.rfind(".") + 1] or narr
+    t = [f"Precio: ${price:,.0f} ({chg:+.1f} % en 24 h)", ""] + ([narr] if narr else [f"Sesgo {bias}. La tendencia de fondo es {trend}{mom_t}.", mood])
+    if ctx and not narr: t.append("Contexto: " + "; ".join(ctx) + ".")
     t.append(f"Niveles clave: soporte {sup:,.0f} · resistencia {res:,.0f}")
-    if hl: t.append(f"Titular a vigilar ({hl['source']}): {hl['text'][:110]}")
+    if hl and not narr: t.append(f"Titular a vigilar ({hl['source']}): {hl['text'][:110]}")
     t.append(halving_ctx(now().date()))
     if why: t.append("Ojo: " + why[0] + ".")
     if caution: t.append("Modo cautela activo: las señales recientes han acertado poco, así que solo se avisa con señales más fuertes.")
@@ -1112,7 +1128,9 @@ def main():
     rslot = nw.strftime("%Y-%m-%d-") + str(nw.hour)
     if nw.hour in hrs and (not RP or RP[-1].get("slot") != rslot):
         label = "mañana" if nw.hour < 13 else "tarde"
-        rep_ = build_report(sc, {**w, **xw}, score, p, rd, r4, items, fg, why, st.get("caution"))
+        narr = llm_text(st, analyst_prompt(sc, {**w, **xw}, score, action, p, rd, r4, fg, items, why, st.get("rep_narr")))
+        if narr: st["rep_narr"] = narr
+        rep_ = build_report(sc, {**w, **xw}, score, p, rd, r4, items, fg, why, st.get("caution"), narr)
         RP.append({"slot": rslot, "ts": nw.isoformat(timespec="seconds"), "title": f"Informe de la {label}", "text": rep_["text"]})
         os.makedirs("docs", exist_ok=True)
         json.dump(RP[-60:], open("docs/reports.json", "w"), ensure_ascii=False)
