@@ -308,7 +308,14 @@ function drawChart(){
     if(k==="macd"){const hs=M.h.slice(o,end),ms=M.m.slice(o,end),ss=M.s.slice(o,end),mx=Math.max(...hs.concat(ms,ss).map(Math.abs))||1,Ym=v=>y0+SH/2-v/mx*(SH/2-4);hs.forEach((v,i)=>{q.fillStyle=v>=0?UP:DN;q.globalAlpha=.6;const a=Ym(v),b=Ym(0);q.fillRect(X(i)-bw/2,Math.min(a,b),bw,Math.max(1,Math.abs(a-b)));q.globalAlpha=1});[["#1d9bf0",ms],[YEL,ss]].forEach(([col,a])=>{q.strokeStyle=col;q.beginPath();a.forEach((v,i)=>i?q.lineTo(X(i),Ym(v)):q.moveTo(X(i),Ym(v)));q.stroke()});q.fillStyle=MUT;q.textAlign="left";q.fillText("MACD",L+4,y0+11)}
   });
   q.fillStyle=MUT;q.textAlign="center";
-  for(let i=0;i<5;i++){const j=Math.round((N-1)*i/4),d=new Date(V[j].t);q.fillText(CFG.tf==="1M"?d.toLocaleDateString("es-ES",{month:"short",year:"2-digit"}):TF[CFG.tf].k>=1440?d.toLocaleDateString("es-ES",{day:"2-digit",month:"short"}):d.toLocaleString("es-ES",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"}),Math.min(Math.max(X(j),40),w-Rm-40),H-6)}
+  let lr=-1e9;
+  for(let i=0;i<5;i++){
+    const j=Math.round((N-1)*i/4),d=new Date(V[j].t);
+    const tx=CFG.tf==="1M"?d.toLocaleDateString("es-ES",{month:"short",year:"2-digit"}):TF[CFG.tf].k>=1440?d.toLocaleDateString("es-ES",{day:"2-digit",month:"short"}):d.toLocaleString("es-ES",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"}).replace(", "," ");
+    const x=Math.min(Math.max(X(j),40),w-Rm-40),hw=q.measureText(tx).width/2;
+    if(x-hw<lr+10)continue;
+    q.fillText(tx,x,H-6);lr=x+hw;
+  }
   CV={V,L,st,pw,N};info(HL!=null&&HL<N?HL:N-1);
 }
 /* zoom y desplazamiento: arrastrar = viajar en el tiempo, pellizcar o rueda = zoom */
