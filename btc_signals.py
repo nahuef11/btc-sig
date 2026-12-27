@@ -138,7 +138,9 @@ def enrich(i):
          - sum(2 for x in STRONG_NEG if x in low) - sum(1 for x in NEG if x in low))
     i["w"] = max(-3, min(3, w))
     i["sent"] = (w > 0) - (w < 0)
-    i["impact"] = any(x in low for x in HIGH)
+    # los artículos de opinión o explicativos ("¿Qué pasaría si…?", "How…") no cuentan como noticia de alto impacto
+    expl = "?" in low or "¿" in low or low.strip().startswith(("what ", "how ", "why ", "should ", "could ", "will ", "qué ", "cómo ", "por qué "))
+    i["impact"] = any(x in low for x in HIGH) and not expl
     return i
 
 
@@ -1172,17 +1174,13 @@ def main():
     write_candles(rd, r4, r1, r15)
     prevr = st.get("read", {})
     rtext, rfacts = build_read(sc, {**w, **xw}, score, action, p, rd, r4, fg, items, why, prevr.get("facts"))
-    if prevr.get("facts") != rfacts:
-        used, tday = st.setdefault("llm", {"day": "", "n": 0}), now().strftime("%Y-%m-%d")
-        if used["day"] != tday: used["day"], used["n"] = tday, 0
-        txt = None
-        if (os.getenv("ANTHROPIC_API_KEY") or os.getenv("GITHUB_TOKEN")) and used["n"] < int(os.getenv("READ_MAX_DAY") or 12):
-            try:
-                txt = analyst_read(analyst_prompt(sc, {**w, **xw}, score, action, p, rd, r4, fg, items, why, prevr.get("text")),
-                                   search=rfacts["m24"] in ("cae con fuerza", "sube con fuerza") or bool(rfacts["h"]))
-                used["n"] += 1
-            except Exception as e: print("Analista falló:", e)
-        st["read"] = {"facts": rfacts, "text": txt or rtext, "ai": bool(txt)}
+    ai_on = bool(os.getenv("ANTHROPIC_API_KEY") or (os.getenv("GITHUB_TOKEN") and os.getenv("READ_AI") != "0"))
+    age = (now() - dt.datetime.fromisoformat(prevr.get("t", "2000-01-01T00:00:00+00:00"))).total_seconds()
+    changed = prevr.get("facts") != rfacts
+    if changed or (ai_on and age > 6 * 3600):  # con IA, se renueva al menos cada 6 h aunque los datos no cambien de tramo
+        txt = llm_text(st, analyst_prompt(sc, {**w, **xw}, score, action, p, rd, r4, fg, items, why, prevr.get("text")),
+                       search=bool(os.getenv("ANTHROPIC_API_KEY")) and (rfacts["m24"] in ("cae con fuerza", "sube con fuerza") or bool(rfacts["h"])))
+        if txt or changed: st["read"] = {"facts": rfacts, "text": txt or rtext, "ai": bool(txt), "t": now().isoformat(timespec="seconds")}
     write_feed(items, {"read": st["read"]["text"], "learn": learn_view(st, xinfo), "expl": expl, "lv": ({k: round(v) for k, v in lv.items()} if lv else None), "gates": why, "price": p[-1], "score": score, "action": action, "fg": fg, "acc": [tot, ok],
                        "weights": {k: round(v, 3) for k, v in w.items()}}, sigs)
     st["weights"] = {k: round(v, 3) for k, v in w.items()}
