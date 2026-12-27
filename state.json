@@ -3841,7 +3841,8 @@
    "ts": "2026-12-20T17:11:03+00:00",
    "price": 46751.0,
    "score": -9,
-   "action": "ESPERAR"
+   "action": "ESPERAR",
+   "ret": 0.0747
   },
   {
    "ts": "2026-12-20T21:27:49+00:00",
@@ -4022,6 +4023,12 @@
    "price": 49888.0,
    "score": -2,
    "action": "ESPERAR"
+  },
+  {
+   "ts": "2026-12-27T20:33:42+00:00",
+   "price": 50243.3,
+   "score": 0,
+   "action": "ESPERAR"
   }
  ],
  "weights": {
@@ -4033,10 +4040,6 @@
   "news": 0.111
  },
  "oi": [
-  [
-   "2026-12-18T10:43:18+00:00",
-   3195713.7700000107
-  ],
   [
    "2026-12-18T11:39:04+00:00",
    3201033.970000012
@@ -4272,6 +4275,10 @@
   [
    "2026-12-27T16:00:12+00:00",
    3526416.1600000146
+  ],
+  [
+   "2026-12-27T20:33:42+00:00",
+   3525754.2800000114
   ]
  ],
  "learn": {
@@ -4419,18 +4426,18 @@
   "facts": {
    "a": "ESPERAR",
    "b": "neutral",
-   "m24": "se mantiene lateral",
+   "m24": "sube",
    "m7": "sube con fuerza",
    "z": "medio",
    "e": true,
    "f": "miedo extremo",
-   "n": "negativas",
+   "n": "mixtas",
    "g": "",
-   "h": "researchwarnsoilandgoldindustr"
+   "h": "bitcoinetfssee282millionchrist"
   },
-  "text": "BTC se mantiene lateral en 24 h y sube con fuerza 7,3 % en la semana. Cotiza por encima de su media de corto plazo; soporte en 48.628 y resistencia en 51.078. Las se\u00f1ales no tienen una direcci\u00f3n clara. Titular destacado (Crypto Briefing): Research warns oil and gold industries may face crash risk - Crypto Briefing. Novedad: hay un titular nuevo de alto impacto.",
+  "text": "BTC sube 1,9 % en 24 h y sube con fuerza 8,3 % en la semana. Cotiza por encima de su media de corto plazo; soporte en 48.628 y resistencia en 51.078. Las se\u00f1ales no tienen una direcci\u00f3n clara. Titular destacado (The Block): Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash\u2019s fund takes the crown. Novedad: hay un titular nuevo de alto impacto; el precio ahora sube en 24 h.",
   "ai": false,
-  "t": "2026-12-27T14:31:47+00:00"
+  "t": "2026-12-27T20:33:44+00:00"
  },
  "paper": {
   "open": null,
@@ -4625,10 +4632,10 @@
    [
     "2026-12-27",
     10000.0,
-    8295.06
+    8352.17
    ]
   ],
-  "eur": 46639.7,
+  "eur": 46960.8,
   "last_sum": "2026-12-25"
  },
  "llm": {
