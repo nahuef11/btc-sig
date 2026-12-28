@@ -1,7 +1,7 @@
 name: BTC señales
 on:
   schedule:
-    - cron: "7 * * * *"
+    - cron: "17,47 * * * *"
   workflow_dispatch:
     inputs:
       probar:
@@ -11,6 +11,9 @@ on:
 permissions:
   contents: write
   models: read
+concurrency:
+  group: btc-senales
+  cancel-in-progress: false
 jobs:
   run:
     runs-on: ubuntu-latest
