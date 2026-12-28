@@ -419,6 +419,7 @@ function learnCard(){
   const L=D&&D.pulse.learn;if(!L)return null;
   const c=el("div","blk");c.appendChild(el("h4","","Ajustes automáticos"));
   const rows=["Modo: "+(L.caution?"cautela":"normal"),"Umbral de aviso: "+L.th];
+  const A=D.pulse.ai;if(A)rows.push("Análisis con IA: "+(A.ok?"activo, "+A.p:"no disponible"+(A.err?", "+A.err:"")));
   if(L.rec[1]>=1)rows.push("Señales recientes acertadas: "+L.rec[0]+" de "+L.rec[1]);
   if(L.best.length)rows.push("Filtros que mejor aciertan: "+L.best.join(", "));
   if(L.worst.length)rows.push("Filtros que peor aciertan: "+L.worst.join(", "));
