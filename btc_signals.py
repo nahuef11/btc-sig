@@ -831,16 +831,19 @@ def halving_ctx(today):
 
 def llm_text(st, prompt, search=False):
     """Texto escrito por la IA (Claude de pago o GitHub Models gratis), con tope diario compartido. None si no hay IA o falla."""
-    if not (os.getenv("ANTHROPIC_API_KEY") or os.getenv("GITHUB_TOKEN")): return None
+    prov = "Claude" if os.getenv("ANTHROPIC_API_KEY") else "GitHub Models" if os.getenv("GITHUB_TOKEN") and os.getenv("READ_AI") != "0" else ""
+    if not prov:
+        st["ai"] = {"p": "", "ok": False, "err": "sin IA configurada"}; return None
     used, tday = st.setdefault("llm", {"day": "", "n": 0}), now().strftime("%Y-%m-%d")
     if used["day"] != tday: used["day"], used["n"] = tday, 0
     if used["n"] >= int(os.getenv("READ_MAX_DAY") or 12): return None
     try:
         t = analyst_read(prompt, search)
         used["n"] += 1
+        st["ai"] = {"p": prov, "ok": bool(t), "err": "" if t else "respuesta vacía"}
         return t
     except Exception as e:
-        print("Analista falló:", e); return None
+        print("Analista falló:", e); st["ai"] = {"p": prov, "ok": False, "err": str(e)[:80]}; return None
 
 
 def build_report(sc, W, score, p, rd, r4, items, fg, why, caution=False, narr=None):
@@ -1127,9 +1130,10 @@ def main():
     hrs = {int(x) for x in (os.getenv("REPORT_HOURS") or "7,19").split(",") if x.strip().isdigit()}
     try: RP = json.load(open("docs/reports.json"))
     except Exception: RP = []
-    rslot = nw.strftime("%Y-%m-%d-") + str(nw.hour)
-    if nw.hour in hrs and (not RP or RP[-1].get("slot") != rslot):
-        label = "mañana" if nw.hour < 13 else "tarde"
+    due = next((h for h in sorted(hrs) if 0 <= nw.hour - h < 5), None)  # ventana de 5 h desde cada hora de informe
+    rslot = nw.strftime("%Y-%m-%d-") + str(due)
+    if due is not None and (not RP or RP[-1].get("slot") != rslot):
+        label = "mañana" if due < 13 else "tarde"
         narr = llm_text(st, analyst_prompt(sc, {**w, **xw}, score, action, p, rd, r4, fg, items, why, st.get("rep_narr")))
         if narr: st["rep_narr"] = narr
         rep_ = build_report(sc, {**w, **xw}, score, p, rd, r4, items, fg, why, st.get("caution"), narr)
@@ -1146,13 +1150,14 @@ def main():
     paper_update(st, action, action != st.get("last"), p[-1], lv, r1)
     sim_update(st, action, action != st.get("last"), p[-1], lv)
     sm_ = st.get("sim")
-    if sm_ and now().hour == int(os.getenv("SIM_HOUR") or 19) and sm_.get("last_sum") != now().strftime("%Y-%m-%d"):
+    if sm_ and now().hour >= int(os.getenv("SIM_HOUR") or 19) and sm_.get("last_sum") != now().strftime("%Y-%m-%d"):
         sm_["last_sum"] = now().strftime("%Y-%m-%d"); admin(sim_summary(sm_))
     if sm_ and os.getenv("TEST_POST") == "true": admin("🧪 PRUEBA\n" + sim_summary(sm_))
     st["last"] = action
 
     n = now()
-    if n.weekday() == 0 and n.hour == 7:
+    if n.weekday() == 0 and 7 <= n.hour < 12 and st.get("wk") != n.strftime("%Y-%m-%d"):
+        st["wk"] = n.strftime("%Y-%m-%d")
         tot, ok = accuracy(st["history"])
         live = f"{ok}/{tot} avisos acertados a {H} días" if tot else "aún sin avisos evaluables"
         ws = ", ".join(f"{k} {v * 100:.0f}%" for k, v in w.items())
@@ -1181,7 +1186,7 @@ def main():
         txt = llm_text(st, analyst_prompt(sc, {**w, **xw}, score, action, p, rd, r4, fg, items, why, prevr.get("text")),
                        search=bool(os.getenv("ANTHROPIC_API_KEY")) and (rfacts["m24"] in ("cae con fuerza", "sube con fuerza") or bool(rfacts["h"])))
         if txt or changed: st["read"] = {"facts": rfacts, "text": txt or rtext, "ai": bool(txt), "t": now().isoformat(timespec="seconds")}
-    write_feed(items, {"read": st["read"]["text"], "learn": learn_view(st, xinfo), "expl": expl, "lv": ({k: round(v) for k, v in lv.items()} if lv else None), "gates": why, "price": p[-1], "score": score, "action": action, "fg": fg, "acc": [tot, ok],
+    write_feed(items, {"ai": st.get("ai"), "read": st["read"]["text"], "learn": learn_view(st, xinfo), "expl": expl, "lv": ({k: round(v) for k, v in lv.items()} if lv else None), "gates": why, "price": p[-1], "score": score, "action": action, "fg": fg, "acc": [tot, ok],
                        "weights": {k: round(v, 3) for k, v in w.items()}}, sigs)
     st["weights"] = {k: round(v, 3) for k, v in w.items()}
     json.dump(st, open(STATE, "w"), indent=1)
