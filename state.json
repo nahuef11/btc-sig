@@ -3897,7 +3897,8 @@
    "ts": "2026-12-22T21:52:09+00:00",
    "price": 47958.7,
    "score": -11,
-   "action": "ESPERAR"
+   "action": "ESPERAR",
+   "ret": 0.0013
   },
   {
    "ts": "2026-12-23T02:07:45+00:00",
@@ -4078,21 +4079,23 @@
    "price": 47956.2,
    "score": -10,
    "action": "ESPERAR"
+  },
+  {
+   "ts": "2026-12-29T23:43:43+00:00",
+   "price": 48019.5,
+   "score": -10,
+   "action": "ESPERAR"
   }
  ],
  "weights": {
   "rsi": 0.0,
-  "macd": 0.399,
-  "trend": 0.326,
+  "macd": 0.402,
+  "trend": 0.322,
   "bb": 0.0,
-  "fg": 0.1,
+  "fg": 0.101,
   "news": 0.112
  },
  "oi": [
-  [
-   "2026-12-18T18:45:53+00:00",
-   3127878.1700000106
-  ],
   [
    "2026-12-18T19:43:34+00:00",
    3121119.930000011
@@ -4328,6 +4331,10 @@
   [
    "2026-12-29T18:06:07+00:00",
    3408837.4900000133
+  ],
+  [
+   "2026-12-29T23:43:42+00:00",
+   3394697.770000015
   ]
  ],
  "learn": {
@@ -4482,11 +4489,11 @@
    "f": "miedo extremo",
    "n": "negativas",
    "g": "",
-   "h": "cryptoexchangebrasilbitcoinhal"
+   "h": "21sharestoshutter9uscryptoetfs"
   },
-  "text": "BTC baja 1,2 % en 24 h y se mantiene lateral en la semana. Cotiza por debajo de su media de corto plazo, cerca del soporte 47.647. Las se\u00f1ales no tienen una direcci\u00f3n clara. Titular destacado (Cointelegraph): Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack. Novedad: hay un titular nuevo de alto impacto; el precio ahora baja en 24 h.",
+  "text": "BTC baja 1,9 % en 24 h y se mantiene lateral en la semana. Cotiza por debajo de su media de corto plazo, cerca del soporte 47.647. Las se\u00f1ales no tienen una direcci\u00f3n clara. Titular destacado (Cointelegraph): 21Shares to shutter 9 US crypto ETFs in January. Novedad: hay un titular nuevo de alto impacto.",
   "ai": false,
-  "t": "2026-12-29T18:06:08+00:00"
+  "t": "2026-12-29T23:43:46+00:00"
  },
  "paper": {
   "open": null,
@@ -4691,11 +4698,11 @@
    [
     "2026-12-29",
     10000.0,
-    8022.74
+    8038.84
    ]
   ],
-  "eur": 45108.6,
-  "last_sum": "2026-12-28"
+  "eur": 45199.1,
+  "last_sum": "2026-12-29"
  },
  "llm": {
   "day": "2026-12-29",
