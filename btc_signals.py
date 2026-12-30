@@ -718,16 +718,38 @@ ANALYST_SYSTEM = (
     "anterior, resume el estado actual con otras palabras. Responde solo con la lectura final.")
 
 
+class _KeepPost(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        h = dict(req.header_items())
+        if urllib.parse.urlparse(newurl).netloc != urllib.parse.urlparse(req.full_url).netloc:
+            h.pop("Authorization", None)  # no enviar el token a otro dominio
+        return urllib.request.Request(newurl, data=req.data, headers=h, method=req.get_method())
+
+
+def post_json(url, headers, body, timeout=90):
+    r = urllib.request.build_opener(_KeepPost).open(urllib.request.Request(url, data=json.dumps(body).encode(), headers=headers, method="POST"), timeout=timeout)
+    raw = r.read().decode("utf-8", "replace")
+    try: return json.loads(raw)
+    except ValueError: raise Exception(f"respuesta no válida (HTTP {r.status}, {r.headers.get('content-type', '?')}): {raw[:70]!r}")
+
+
 def analyst_github(prompt, tok):
     """Lectura escrita con GitHub Models (gratis con límites, usa el GITHUB_TOKEN del workflow con permiso models: read). Sin acceso a internet."""
     body = {"model": os.getenv("READ_MODEL_GH") or "openai/gpt-4.1-mini", "max_tokens": 700, "temperature": .3,
             "messages": [{"role": "system", "content": ANALYST_SYSTEM + " No tienes acceso a internet: usa solo los datos y titulares recibidos."},
                          {"role": "user", "content": prompt}]}
-    req = urllib.request.Request("https://models.github.ai/inference/chat/completions", data=json.dumps(body).encode(),
-                                 headers={"Authorization": f"Bearer {tok}", "Content-Type": "application/json",
-                                          "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"})
-    r = json.loads(urllib.request.urlopen(req, timeout=90).read())
-    return r["choices"][0]["message"]["content"].replace("**", "").strip()[:700] or None
+    hd = {"Authorization": f"Bearer {tok}", "Content-Type": "application/json", "Accept": "application/vnd.github+json",
+          "X-GitHub-Api-Version": "2022-11-28"}
+    errs = []
+    for url in ("https://models.github.ai/inference/chat/completions", "https://models.inference.ai.azure.com/chat/completions"):
+        try:
+            r = post_json(url, hd, body)
+            txt = r["choices"][0]["message"]["content"].replace("**", "").strip()[:700]
+            if txt: return txt
+            errs.append("respuesta vacía")
+        except Exception as e:
+            errs.append(str(e)[:90])
+    raise Exception(" | ".join(errs)[:160])
 
 
 def analyst_read(prompt, search=False):
