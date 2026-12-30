@@ -3911,7 +3911,8 @@
    "ts": "2026-12-23T09:48:01+00:00",
    "price": 47130.7,
    "score": -11,
-   "action": "ESPERAR"
+   "action": "ESPERAR",
+   "ret": 0.0362
   },
   {
    "ts": "2026-12-23T17:10:42+00:00",
@@ -4098,6 +4099,12 @@
    "price": 48575.0,
    "score": -8,
    "action": "ESPERAR"
+  },
+  {
+   "ts": "2026-12-30T11:22:18+00:00",
+   "price": 48838.0,
+   "score": -7,
+   "action": "ESPERAR"
   }
  ],
  "weights": {
@@ -4109,10 +4116,6 @@
   "news": 0.113
  },
  "oi": [
-  [
-   "2026-12-18T21:36:13+00:00",
-   3111074.6700000106
-  ],
   [
    "2026-12-18T22:34:13+00:00",
    3071721.800000012
@@ -4348,6 +4351,10 @@
   [
    "2026-12-30T07:39:27+00:00",
    3327053.9400000134
+  ],
+  [
+   "2026-12-30T11:22:18+00:00",
+   3347997.670000014
   ]
  ],
  "learn": {
@@ -4495,18 +4502,18 @@
   "facts": {
    "a": "ESPERAR",
    "b": "neutral",
-   "m24": "se mantiene lateral",
+   "m24": "sube",
    "m7": "sube con fuerza",
-   "z": "resistencia",
+   "z": "soporte",
    "e": true,
    "f": "miedo extremo",
    "n": "negativas",
    "g": "",
-   "h": "bitcoinslipsastreasuryyieldsto"
+   "h": "theyearincryptoetfs2026wallstr"
   },
-  "text": "BTC se mantiene lateral en 24 h y sube con fuerza 3,3 % en la semana. Cotiza por encima de su media de corto plazo, cerca de la resistencia 48.700. Las se\u00f1ales no tienen una direcci\u00f3n clara. Titular destacado (Investing.com): Bitcoin slips as Treasury yields top 5%, ETF outflows return - Investing.com. Novedad: hay un titular nuevo de alto impacto; el precio ahora se mantiene lateral en 24 h.",
+  "text": "BTC sube 1,2 % en 24 h y sube con fuerza 3,9 % en la semana. Cotiza por encima de su media de corto plazo, cerca del soporte 48.628. Las se\u00f1ales no tienen una direcci\u00f3n clara. Titular destacado (Decrypt): The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits. Novedad: hay un titular nuevo de alto impacto; el precio ahora sube en 24 h.",
   "ai": false,
-  "t": "2026-12-30T07:39:36+00:00"
+  "t": "2026-12-30T11:22:20+00:00"
  },
  "paper": {
   "open": null,
@@ -4716,10 +4723,10 @@
    [
     "2026-12-30",
     10000.0,
-    8129.74
+    8188.58
    ]
   ],
-  "eur": 45710.2,
+  "eur": 46041.0,
   "last_sum": "2026-12-29"
  },
  "llm": {
