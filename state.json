@@ -4168,6 +4168,12 @@
    "price": 48914.1,
    "score": -11,
    "action": "ESPERAR"
+  },
+  {
+   "ts": "2027-01-01T18:16:57+00:00",
+   "price": 49000.1,
+   "score": -12,
+   "action": "ESPERAR"
   }
  ],
  "weights": {
@@ -4179,10 +4185,6 @@
   "news": 0.112
  },
  "oi": [
-  [
-   "2026-12-19T07:47:00+00:00",
-   3203735.0200000107
-  ],
   [
    "2026-12-19T08:39:19+00:00",
    3218652.4600000116
@@ -4418,6 +4420,10 @@
   [
    "2027-01-01T14:47:33+00:00",
    3475028.6300000176
+  ],
+  [
+   "2027-01-01T18:16:57+00:00",
+   3529797.280000016
   ]
  ],
  "learn": {
@@ -4565,18 +4571,18 @@
   "facts": {
    "a": "ESPERAR",
    "b": "neutral",
-   "m24": "baja",
+   "m24": "se mantiene lateral",
    "m7": "baja",
    "z": "soporte",
    "e": true,
    "f": "miedo extremo",
    "n": "negativas",
    "g": "",
-   "h": "usbitcoinetfspostfirstannualne"
+   "h": "newyearnewcongresspoisedtocras"
   },
-  "text": "BTC baja 1,3 % en 24 h y baja 1,8 % en la semana. Cotiza por encima de su media de corto plazo, cerca del soporte 48.768. Las se\u00f1ales no tienen una direcci\u00f3n clara. Titular destacado (Cointelegraph): US Bitcoin ETFs post first annual net outflows as investors pull $7.3B. Novedad: hay un titular nuevo de alto impacto.",
+  "text": "BTC se mantiene lateral en 24 h y baja 1,7 % en la semana. Cotiza por encima de su media de corto plazo, cerca del soporte 48.768. Las se\u00f1ales no tienen una direcci\u00f3n clara. Titular destacado (The Block): New year, new Congress poised to crash crypto\u2019s party as Warren, Waters and Brown take charge. Novedad: hay un titular nuevo de alto impacto; el precio ahora se mantiene lateral en 24 h.",
   "ai": false,
-  "t": "2027-01-01T14:42:49+00:00"
+  "t": "2027-01-01T18:16:59+00:00"
  },
  "paper": {
   "open": null,
@@ -4796,10 +4802,10 @@
    [
     "2027-01-01",
     10000.0,
-    8265.43
+    8281.33
    ]
   ],
-  "eur": 46473.1,
+  "eur": 46562.5,
   "last_sum": "2026-12-31"
  },
  "llm": {
