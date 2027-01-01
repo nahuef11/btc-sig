@@ -34,6 +34,8 @@ jobs:
           SIM_HOUR: ${{ vars.SIM_HOUR }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          READ_MODEL_GEMINI: ${{ vars.READ_MODEL_GEMINI }}
           READ_MODEL: ${{ vars.READ_MODEL }}
           READ_MAX_DAY: ${{ vars.READ_MAX_DAY }}
           X_API_KEY: ${{ secrets.X_API_KEY }}
