@@ -3988,7 +3988,8 @@
    "ts": "2026-12-25T23:52:08+00:00",
    "price": 49895.1,
    "score": -3,
-   "action": "ESPERAR"
+   "action": "ESPERAR",
+   "ret": -0.0511
   },
   {
    "ts": "2026-12-26T05:39:03+00:00",
@@ -4187,6 +4188,12 @@
    "price": 48916.3,
    "score": -12,
    "action": "ESPERAR"
+  },
+  {
+   "ts": "2027-01-01T23:53:02+00:00",
+   "price": 47344.3,
+   "score": -14,
+   "action": "ESPERAR"
   }
  ],
  "weights": {
@@ -4198,10 +4205,6 @@
   "news": 0.112
  },
  "oi": [
-  [
-   "2026-12-19T19:04:08+00:00",
-   3235968.800000013
-  ],
   [
    "2026-12-19T22:01:26+00:00",
    3183531.9600000107
@@ -4437,6 +4440,10 @@
   [
    "2027-01-01T20:26:15+00:00",
    3519478.0400000154
+  ],
+  [
+   "2027-01-01T23:53:02+00:00",
+   3362307.450000015
   ]
  ],
  "learn": {
@@ -4584,18 +4591,18 @@
   "facts": {
    "a": "ESPERAR",
    "b": "neutral",
-   "m24": "se mantiene lateral",
-   "m7": "baja",
-   "z": "soporte",
-   "e": true,
+   "m24": "cae con fuerza",
+   "m7": "cae con fuerza",
+   "z": "resistencia",
+   "e": false,
    "f": "miedo extremo",
    "n": "negativas",
    "g": "",
-   "h": "3accionesdecomputacincunticaqu"
+   "h": "bitcoinstarts2027below50000wit"
   },
-  "text": "BTC se mantiene lateral en 24 h y baja 1,7 % en la semana. Cotiza por encima de su media de corto plazo, cerca del soporte 48.768. Las se\u00f1ales no tienen una direcci\u00f3n clara. Titular destacado (WEEX): 3 acciones de computaci\u00f3n cu\u00e1ntica que podr\u00edan ayudarte a hacer una fortuna - WEEX. Novedad: hay un titular nuevo de alto impacto.",
+  "text": "BTC cae con fuerza 4,0 % en 24 h y cae con fuerza 5,1 % en la semana. Cotiza por debajo de su media de corto plazo, cerca de la resistencia 47.445. Las se\u00f1ales no tienen una direcci\u00f3n clara. Titular destacado (PrimeXBT): Bitcoin starts 2027 below $50,000 with US data and a Fed meeting ahead - PrimeXBT. Novedad: hay un titular nuevo de alto impacto; el precio ahora cae con fuerza en 24 h.",
   "ai": false,
-  "t": "2027-01-01T20:20:07+00:00"
+  "t": "2027-01-01T23:53:04+00:00"
  },
  "paper": {
   "open": null,
@@ -4815,10 +4822,10 @@
    [
     "2027-01-01",
     10000.0,
-    8265.66
+    7998.88
    ]
   ],
-  "eur": 46474.4,
+  "eur": 44974.4,
   "last_sum": "2027-01-01"
  },
  "llm": {
