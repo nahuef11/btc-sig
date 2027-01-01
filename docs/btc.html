@@ -431,7 +431,7 @@ function learnCard(){
   const chips=el("div","chips"),add=(k,v,col)=>{const e=el("span","chip",k+" "),b=el("b","",v);if(col)b.style.color=col;e.appendChild(b);chips.appendChild(e)};
   add("Modo",L.caution?"cautela":"normal",L.caution?"var(--wait)":"var(--buy)");
   add("Umbral",L.th);
-  if(A)add("IA",A.ok?"activa":"no disponible",A.ok?"var(--buy)":"var(--sell)");
+  if(A)add("IA",A.ok?"activa · "+A.p:"no disponible",A.ok?"var(--buy)":"var(--sell)");
   if(L.rec[1]>=1)add("Aciertos",L.rec[0]+" de "+L.rec[1]);
   c.appendChild(chips);
   const rows=[];
