@@ -727,7 +727,10 @@ class _KeepPost(urllib.request.HTTPRedirectHandler):
 
 
 def post_json(url, headers, body, timeout=90):
-    r = urllib.request.build_opener(_KeepPost).open(urllib.request.Request(url, data=json.dumps(body).encode(), headers=headers, method="POST"), timeout=timeout)
+    try:
+        r = urllib.request.build_opener(_KeepPost).open(urllib.request.Request(url, data=json.dumps(body).encode(), headers=headers, method="POST"), timeout=timeout)
+    except urllib.error.HTTPError as e:
+        raise Exception(f"HTTP {e.code}: {e.read().decode('utf-8', 'replace')[:90]!r}")
     raw = r.read().decode("utf-8", "replace")
     try: return json.loads(raw)
     except ValueError: raise Exception(f"respuesta no válida (HTTP {r.status}, {r.headers.get('content-type', '?')}): {raw[:70]!r}")
@@ -738,25 +741,49 @@ def analyst_github(prompt, tok):
     body = {"model": os.getenv("READ_MODEL_GH") or "openai/gpt-4.1-mini", "max_tokens": 700, "temperature": .3,
             "messages": [{"role": "system", "content": ANALYST_SYSTEM + " No tienes acceso a internet: usa solo los datos y titulares recibidos."},
                          {"role": "user", "content": prompt}]}
-    hd = {"Authorization": f"Bearer {tok}", "Content-Type": "application/json", "Accept": "application/vnd.github+json",
-          "X-GitHub-Api-Version": "2022-11-28"}
     errs = []
-    for url in ("https://models.github.ai/inference/chat/completions", "https://models.inference.ai.azure.com/chat/completions"):
+    for ver in ("2022-11-28", "2026-03-10"):
+        hd = {"Authorization": f"Bearer {tok}", "Content-Type": "application/json", "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": ver}
         try:
-            r = post_json(url, hd, body)
+            r = post_json("https://models.github.ai/inference/chat/completions", hd, body)
             txt = r["choices"][0]["message"]["content"].replace("**", "").strip()[:700]
             if txt: return txt
             errs.append("respuesta vacía")
         except Exception as e:
             errs.append(str(e)[:90])
-    raise Exception(" | ".join(errs)[:160])
+    raise Exception(" | ".join(errs)[:170])
+
+
+def analyst_gemini(prompt, key):
+    """Lectura con Gemini (API gratuita de Google AI Studio, con límites). Sin acceso a internet."""
+    model = os.getenv("READ_MODEL_GEMINI") or "gemini-2.5-flash"
+    body = {"systemInstruction": {"parts": [{"text": ANALYST_SYSTEM + " No tienes acceso a internet: usa solo los datos y titulares recibidos."}]},
+            "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+            "generationConfig": {"maxOutputTokens": 1500, "temperature": .3}}
+    r = post_json(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                  {"x-goog-api-key": key, "Content-Type": "application/json"}, body)
+    return " ".join(p_.get("text", "") for p_ in r["candidates"][0]["content"]["parts"]).replace("**", "").strip()[:700] or None
+
+
+def ai_providers():
+    out = []
+    if os.getenv("ANTHROPIC_API_KEY"): out.append(("Claude", analyst_claude))
+    if os.getenv("GEMINI_API_KEY"): out.append(("Gemini", lambda p, s: analyst_gemini(p, os.getenv("GEMINI_API_KEY"))))
+    if os.getenv("GITHUB_TOKEN") and os.getenv("READ_AI") != "0": out.append(("GitHub Models", lambda p, s: analyst_github(p, os.getenv("GITHUB_TOKEN"))))
+    return out
 
 
 def analyst_read(prompt, search=False):
-    if os.getenv("ANTHROPIC_API_KEY"): return analyst_claude(prompt, search)
-    tok = os.getenv("GITHUB_TOKEN")
-    if tok and os.getenv("READ_AI") != "0": return analyst_github(prompt, tok)
-    return None
+    """Prueba los proveedores configurados por orden (Claude, Gemini, GitHub Models); devuelve (proveedor, texto)."""
+    errs = []
+    for name, fn in ai_providers():
+        try:
+            t = fn(prompt, search)
+            if t: return name, t
+            errs.append(f"{name}: respuesta vacía")
+        except Exception as e:
+            errs.append(f"{name}: {str(e)[:80]}")
+    raise Exception(" | ".join(errs) or "sin IA configurada")
 
 
 def moves(p, r4):
@@ -852,20 +879,19 @@ def halving_ctx(today):
 
 
 def llm_text(st, prompt, search=False):
-    """Texto escrito por la IA (Claude de pago o GitHub Models gratis), con tope diario compartido. None si no hay IA o falla."""
-    prov = "Claude" if os.getenv("ANTHROPIC_API_KEY") else "GitHub Models" if os.getenv("GITHUB_TOKEN") and os.getenv("READ_AI") != "0" else ""
-    if not prov:
+    """Texto escrito por la IA (la primera que funcione), con tope diario compartido. None si no hay IA o falla."""
+    if not ai_providers():
         st["ai"] = {"p": "", "ok": False, "err": "sin IA configurada"}; return None
     used, tday = st.setdefault("llm", {"day": "", "n": 0}), now().strftime("%Y-%m-%d")
     if used["day"] != tday: used["day"], used["n"] = tday, 0
     if used["n"] >= int(os.getenv("READ_MAX_DAY") or 12): return None
     try:
-        t = analyst_read(prompt, search)
+        name, t = analyst_read(prompt, search)
         used["n"] += 1
-        st["ai"] = {"p": prov, "ok": bool(t), "err": "" if t else "respuesta vacía"}
+        st["ai"] = {"p": name, "ok": True, "err": ""}
         return t
     except Exception as e:
-        print("Analista falló:", e); st["ai"] = {"p": prov, "ok": False, "err": str(e)[:80]}; return None
+        print("Analista falló:", e); st["ai"] = {"p": "", "ok": False, "err": str(e)[:150]}; return None
 
 
 def build_report(sc, W, score, p, rd, r4, items, fg, why, caution=False, narr=None):
@@ -1201,7 +1227,7 @@ def main():
     write_candles(rd, r4, r1, r15)
     prevr = st.get("read", {})
     rtext, rfacts = build_read(sc, {**w, **xw}, score, action, p, rd, r4, fg, items, why, prevr.get("facts"))
-    ai_on = bool(os.getenv("ANTHROPIC_API_KEY") or (os.getenv("GITHUB_TOKEN") and os.getenv("READ_AI") != "0"))
+    ai_on = bool(ai_providers())
     age = (now() - dt.datetime.fromisoformat(prevr.get("t", "2000-01-01T00:00:00+00:00"))).total_seconds()
     changed = prevr.get("facts") != rfacts
     if changed or (ai_on and age > 6 * 3600):  # con IA, se renueva al menos cada 6 h aunque los datos no cambien de tramo
